@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22",
+ "generated": "2026-11-29",
  "bch": [
   {
    "name": "TUC-873RH-7 - Herbicide-tolerant sugarcane",
@@ -250,14 +250,6 @@
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000044668"
   },
   {
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 - Insect-resistant maize",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-269708-1",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000041d8c"
-  },
-  {
    "name": "SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 - Insect-resistant maize",
    "iso": "",
    "identifier": "bch-lmo-scbd-269713-1",
@@ -296,14 +288,6 @@
    "organism": "",
    "trait": "",
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019c06"
-  },
-  {
-   "name": "SYN-IR162-4 × MON-89Ø34-3 × SYN-Ø53Ø7-1 - Insect-resistant maize",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-269723-1",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000041d9b"
   },
   {
    "name": "BXN™ Plus Bollgard™ Cotton",
@@ -432,14 +416,6 @@
    "organism": "",
    "trait": "",
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd080000001c3f3"
-  },
-  {
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 - Insect-resistant maize",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-269701-1",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000041d85"
   },
   {
    "name": "Maize with modified growth characteristics",
@@ -578,14 +554,6 @@
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd08000000199ee"
   },
   {
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 - Insect resistant maize",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-115549-1",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd080000001c35d"
-  },
-  {
    "name": "Rubber tree modified to express Human atrial natriuretic factor",
    "iso": "",
    "identifier": "bch-lmo-scbd-108909-1",
@@ -672,14 +640,6 @@
    "organism": "",
    "trait": "",
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd080000001a96c"
-  },
-  {
-   "name": "SYN-IR162-4 × SYN-Ø53Ø7-1 - Insect resistant maize",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-112642-1",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd080000001b802"
   },
   {
    "name": "Barley modified for tolerance to drought and nutrient deficiencies",
@@ -922,14 +882,6 @@
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd080000001c1bb"
   },
   {
-   "name": "MON-87427-7 × SYN-IR162-4 - Herbicide tolerant, Insect resistant maize",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-115663-4",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd080000001c3cf"
-  },
-  {
    "name": "MON-ØØ1Ø1-8 × MON-ØØ163-7 - Roundup Ready™ alfalfa",
    "iso": "",
    "identifier": "bch-lmo-scbd-16135-7",
@@ -1048,14 +1000,6 @@
    "organism": "",
    "trait": "",
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000043b69"
-  },
-  {
-   "name": "Pseudomonas fluorescens strain SBW25 modified for biocontrol of fungal pathogens",
-   "iso": "",
-   "identifier": "bch-lmo-scbd-100725-4",
-   "organism": "",
-   "trait": "",
-   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000018975"
   },
   {
    "name": "Barley modified for increased (1,3-1,4)-β-glucan degradation",
@@ -1600,6 +1544,62 @@
    "organism": "",
    "trait": "",
    "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000003c2d"
+  },
+  {
+   "name": "SYN-ØØØDA-9 - Tomato Modified for delayed softening",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-15406-6",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000003c2e"
+  },
+  {
+   "name": "MON-87427-7 × MON-89Ø34-3 × MON-88Ø17-3 - Insect resistant Herbicide tolerant Corn",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-105693-1",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019cdd"
+  },
+  {
+   "name": "SHD-27531-4 - Moontea™ carnation",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-105802-2",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019d4a"
+  },
+  {
+   "name": "VECTORMUNE® FP-LT Vaccine",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-105206-1",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019af6"
+  },
+  {
+   "name": "Yeast modified for the production of Farnesene",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-105207-2",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019af7"
+  },
+  {
+   "name": "Potato modified for antimicrobial activity",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-106306-2",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019f42"
+  },
+  {
+   "name": "UFL-X17CP-9 - Papaya modified for resistance to Papaya Ringspot Virus",
+   "iso": "",
+   "identifier": "bch-lmo-scbd-106312-1",
+   "organism": "",
+   "trait": "",
+   "url": "https://bch.cbd.int/database/record?documentid=52000000cbd0800000019f48"
   }
  ],
  "ogtr": [
