@@ -1,6 +1,6 @@
 {
  "note": "IPPC official contact points, Article VIII.2. ORGANIZATION ONLY - the source is a contact list and every personal field is dropped before writing, with an assertion. No website is published in this source, so these name a body and do not link it.",
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "contacts": [
   {
    "country": "Guyana",
@@ -201,8 +201,8 @@
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
-   "country": "Philippines",
-   "region": "Asia",
+   "country": "Belize",
+   "region": "Latin America and Caribbean",
    "organization": "Plant Health Department, Belize Agricultural Health Authority",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
@@ -474,6 +474,12 @@
    "country": "Iran- Islamic Republic of",
    "region": "Near East",
    "organization": "Plant Protection Organization",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Philippines",
+   "region": "Asia",
+   "organization": "Bureau of Plant Industry",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
@@ -783,12 +789,6 @@
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
-   "country": "Senegal",
-   "region": "Africa",
-   "organization": "MASAE/DPV/Division Legislation et Quarantaine des Plantes",
-   "_source": "IPPC official contact points, Art. VIII.2"
-  },
-  {
    "country": "Malaysia",
    "region": "Asia",
    "organization": "Department of Agriculture Malaysia",
@@ -1086,6 +1086,18 @@
    "country": "Afghanistan",
    "region": "Near East",
    "organization": "Ministry of Agriculture, Irrigation and livestock",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Senegal",
+   "region": "Africa",
+   "organization": "Direction de la Protection des Végétaux (DPV) du Ministère de l'Agriculture de la Souverainité Alimentaire et de l'Elevage (MASAE)",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Ecuador",
+   "region": "Latin America and Caribbean",
+   "organization": "Agencia de Regulación y Control Fito y Zoosanitario - AGROCALIDAD",
    "_source": "IPPC official contact points, Art. VIII.2"
   }
  ]
