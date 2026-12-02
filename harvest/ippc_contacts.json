@@ -1,6 +1,6 @@
 {
  "note": "IPPC official contact points, Article VIII.2. ORGANIZATION ONLY - the source is a contact list and every personal field is dropped before writing, with an assertion. No website is published in this source, so these name a body and do not link it.",
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "contacts": [
   {
    "country": "Guyana",
@@ -879,12 +879,6 @@
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
-   "country": "Pakistan",
-   "region": "Asia",
-   "organization": "Department of Plant Protection",
-   "_source": "IPPC official contact points, Art. VIII.2"
-  },
-  {
    "country": "Azerbaijan",
    "region": "Europe",
    "organization": "AZERBAIJAN FOOD SAFETY AGENCY",
@@ -947,7 +941,7 @@
   {
    "country": "Greece",
    "region": "Europe",
-   "organization": "National Plant Protection Organization of Greece -Directorate of Plant Protection Production -\\tHellenic Ministry of Rural Development and Food",
+   "organization": "National Plant Protection Organization of Greece -Directorate of Plant Protection Production - Hellenic Ministry of Rural Development and Food",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
@@ -1098,6 +1092,12 @@
    "country": "Ecuador",
    "region": "Latin America and Caribbean",
    "organization": "Agencia de Regulación y Control Fito y Zoosanitario - AGROCALIDAD",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Pakistan",
+   "region": "Asia",
+   "organization": "National Agri-trade & Food Safety Authority (NAFSA), Government of Pakistan",
    "_source": "IPPC official contact points, Art. VIII.2"
   }
  ]
