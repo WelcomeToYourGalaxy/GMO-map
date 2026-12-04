@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHLMOSCBD1122611": {
@@ -2237,1515 +2237,249 @@
    ],
    "developer": ""
   },
-  "SYNIR6045SYN053071MON000219": {
-   "id": "SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+  "NMK897245": {
+   "id": "NMK-89724-5",
    "organism": "",
-   "name": "SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Glyphosate tolerant, Coleoptera resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "VC0019027": {
-   "id": "VCO-Ø19Ø2-7",
-   "organism": "",
-   "name": "VCO-Ø19Ø2-7 - Glyphosate tolerant maize",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "VC0018961": {
-   "id": "VCO-Ø1896-1",
-   "organism": "",
-   "name": "VCO-Ø1896-1 - Glyphosate tolerant maize",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYN053071MON000219": {
-   "id": "SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Insect-resistant, herbicide-tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR6045MON890343MON000219": {
-   "id": "SYN-IR6Ø4-5 × MON-89Ø34-3 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-IR6Ø4-5 × MON-89Ø34-3 × MON-ØØØ21-9 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNE32725SYNIR6045MON000219": {
-   "id": "SYN-E3272-5 × SYN-IR6Ø4-5 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-E3272-5 × SYN-IR6Ø4-5 × MON-ØØØ21-9 - Modified thermostable alpha-amylase, insect-resistant, herbicide-tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Biofuel production",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025ACSGH0013MON159857": {
-   "id": "BCS-GHØØ2-5 × ACS-GHØØ1-3 × MON-15985-7",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × ACS-GHØØ1-3 × MON-15985-7 - Herbicide-tolerant, insect-resistant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Streptomycin"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025MON159857": {
-   "id": "BCS-GHØØ2-5 × MON-15985-7",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × MON-15985-7 - Herbicide-tolerant, insect-resistant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Streptomycin"
-   ],
-   "developer": ""
-  },
-  "VC0019365": {
-   "id": "VCO-Ø1936-5",
-   "organism": "",
-   "name": "VCO-Ø1936-5 - Glyphosate tolerant maize",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNE32725MON000219": {
-   "id": "SYN-E3272-5 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-E3272-5 × MON-ØØØ21-9 - Modified thermostable alpha-amylase, herbicide-tolerant maize",
-   "traits": [
-    "Resistance to herbicides",
-    "Biofuel production",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025SYNIR67B1": {
-   "id": "BCS-GHØØ2-5 × SYN-IR67B-1",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "MON890343MON000219": {
-   "id": "MON-89Ø34-3 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "MON-89Ø34-3 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNIR6045MON890343SYN053071MON000219": {
-   "id": "SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "DP9156354": {
-   "id": "DP-915635-4",
-   "organism": "",
-   "name": "DP-915635-4 - Borer-resistant, herbicide-tolerant maize",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Changes in physiology and/or production",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003331": {
-   "id": "bch-lmo-scbd-100333-1",
-   "organism": "",
-   "name": "Sugar cane resistant to insects",
-   "traits": [],
-   "developer": ""
-  },
-  "BCHLMOSCBD2589371": {
-   "id": "bch-lmo-scbd-258937-1",
-   "organism": "",
-   "name": "Phytase maize",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Vitamins"
-   ],
-   "developer": ""
-  },
-  "ACSGM0029": {
-   "id": "ACS-GMØØ2-9",
-   "organism": "",
-   "name": "ACS-GMØØ2-9 - Herbicide-tolerant soybean",
-   "traits": [
-    "Glufosinate",
-    "Ampicillin"
-   ],
-   "developer": ""
-  },
-  "FL0406198": {
-   "id": "FLO-4Ø619-8",
-   "organism": "",
-   "name": "FLO-4Ø619-8 - Moonshade™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "FL0112269": {
-   "id": "FLO-11226-9",
-   "organism": "",
-   "name": "FLO-11226-9 - Moonshade™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0113518": {
-   "id": "FLO-11351-8",
-   "organism": "",
-   "name": "FLO-11351-8 - Moonshade™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0074425": {
-   "id": "FLO-Ø7442-5",
-   "organism": "",
-   "name": "FLO-Ø7442-5 - Moondust™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FGN01A215FGN03S195FGN06K594": {
-   "id": "FGN-Ø1A21-5 × FGN-Ø3S19-5 × FGN-Ø6K59-4",
-   "organism": "",
-   "name": "FGN-Ø1A21-5 × FGN-Ø3S19-5 × FGN-Ø6K59-4 - Insect-resistant, herbicide-tolerant, high yield eucalyptus",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glyphosate",
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Neomycin",
-    "Changes in physiology and/or production",
-    "Yield",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "FGN01A215FGN03S195": {
-   "id": "FGN-Ø1A21-5 × FGN-Ø3S19-5",
-   "organism": "",
-   "name": "FGN-Ø1A21-5 × FGN-Ø3S19-5 - Herbicide-tolerant, high yield eucalyptus",
-   "traits": [
-    "Resistance to herbicides",
-    "Glyphosate",
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Neomycin",
-    "Changes in physiology and/or production",
-    "Yield",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "FGN01A215FGN06K594": {
-   "id": "FGN-Ø1A21-5 × FGN-Ø6K59-4",
-   "organism": "",
-   "name": "FGN-Ø1A21-5 × FGN-Ø6K59-4 - Insect-resistant, high yield eucalyptus",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Neomycin",
-    "Changes in physiology and/or production",
-    "Yield",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "FGN03S195FGN06K594": {
-   "id": "FGN-Ø3S19-5 × FGN-Ø6K59-4",
-   "organism": "",
-   "name": "FGN-Ø3S19-5 × FGN-Ø6K59-4 - Herbicide-tolerant, insect-resistant eucalyptus",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glyphosate",
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Neomycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1050391": {
-   "id": "bch-lmo-scbd-105039-1",
-   "organism": "",
-   "name": "Female-specific Dominant Lethal Olive Fly",
-   "traits": [
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1037353": {
-   "id": "bch-lmo-scbd-103735-3",
-   "organism": "",
-   "name": "Rice Modified for Multiple Disease Resistance",
-   "traits": [
-    "Bacteria",
-    "Fungi",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1054792": {
-   "id": "bch-lmo-scbd-105479-2",
-   "organism": "",
-   "name": "BXN™ Plus Bollgard™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Bromoxynil"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1054782": {
-   "id": "bch-lmo-scbd-105478-2",
-   "organism": "",
-   "name": "BXN™ Plus Bollgard™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Bromoxynil"
-   ],
-   "developer": ""
-  },
-  "DP321381": {
-   "id": "DP-32138-1",
-   "organism": "",
-   "name": "DP-32138-1 - 32138 SPT Maintainer",
-   "traits": [
-    "Selectable marker genes and reporter genes",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1054802": {
-   "id": "bch-lmo-scbd-105480-2",
-   "organism": "",
-   "name": "BXN™ Plus Bollgard™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Bromoxynil"
-   ],
-   "developer": ""
-  },
-  "TUC873RH7": {
-   "id": "TUC-873RH-7",
-   "organism": "",
-   "name": "TUC-873RH-7 - Herbicide-tolerant sugarcane",
-   "traits": [
-    "Glyphosate",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "CTC141174": {
-   "id": "CTC-14117-4",
-   "organism": "",
-   "name": "CTC-14117-4 - Sugarcane modified for insect resistance",
-   "traits": [
-    "Lepidoptera (butterflies and moths)"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003352": {
-   "id": "bch-lmo-scbd-100335-2",
-   "organism": "",
-   "name": "Sugar cane resistant to herbicide",
-   "traits": [],
-   "developer": ""
-  },
-  "BCHLMOSCBD2814712": {
-   "id": "bch-lmo-scbd-281471-2",
-   "organism": "",
-   "name": "GloFish® Electric Green® Tetra",
-   "traits": [
-    "Changes in physiology and/or production"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD2603251": {
-   "id": "bch-lmo-scbd-260325-1",
-   "organism": "",
-   "name": "Green fluorescent zebrafish",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Pigmentation / Coloration"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD454064": {
-   "id": "bch-lmo-scbd-45406-4",
-   "organism": "",
-   "name": "GloFish®",
-   "traits": [
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "CTC932094": {
-   "id": "CTC-932Ø9-4",
-   "organism": "",
-   "name": "CTC-932Ø9-4 - Insect resistant sugarcane",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Resistance to antibiotics",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003272": {
-   "id": "bch-lmo-scbd-100327-2",
-   "organism": "",
-   "name": "Sugar cane resistant to fungi",
-   "traits": [],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003244": {
-   "id": "bch-lmo-scbd-100324-4",
-   "organism": "",
-   "name": "Sugar cane resistant to fungi and herbicide",
-   "traits": [],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003302": {
-   "id": "bch-lmo-scbd-100330-2",
-   "organism": "",
-   "name": "Sugar cane resistant to fungi and tolerant to the herbicide Basta",
-   "traits": [],
-   "developer": ""
-  },
-  "BCHLMOSCBD403195": {
-   "id": "bch-lmo-scbd-40319-5",
-   "organism": "",
-   "name": "Linseed with altered fatty acids and oil composition",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD403144": {
-   "id": "bch-lmo-scbd-40314-4",
-   "organism": "",
-   "name": "Potato with modified starch composition",
-   "traits": [
-    "Amylose and amylopectin ratio",
-    "Imidazolinone",
-    "Sulfonylurea",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "MAHEE0016": {
-   "id": "MAH-EEØØ1-6",
-   "organism": "",
-   "name": "MAH-EEØØ1-6 - Bt eggplant (Bt brinjal)",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Kanamycin",
-    "Streptomycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159031": {
-   "id": "bch-lmo-scbd-115903-1",
-   "organism": "",
-   "name": "Bt okra",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159093": {
-   "id": "bch-lmo-scbd-115909-3",
-   "organism": "",
-   "name": "Male sterile Indian mustard",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159102": {
-   "id": "bch-lmo-scbd-115910-2",
-   "organism": "",
-   "name": "Fertility restorer Indian mustard",
-   "traits": [
-    "Glufosinate",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159111": {
-   "id": "bch-lmo-scbd-115911-1",
-   "organism": "",
-   "name": "Dhara Mustard Hybrid-11",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159122": {
-   "id": "bch-lmo-scbd-115912-2",
-   "organism": "",
-   "name": "Bt cauliflower",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159143": {
-   "id": "bch-lmo-scbd-115914-3",
-   "organism": "",
-   "name": "Bt rice",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1159152": {
-   "id": "bch-lmo-scbd-115915-2",
-   "organism": "",
-   "name": "Bt rice",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1036305": {
-   "id": "bch-lmo-scbd-103630-5",
-   "organism": "",
-   "name": "Cowpea resistant to lepidoptera pests",
-   "traits": [
-    "European corn borer (Ostrinia nubilalis)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1036362": {
-   "id": "bch-lmo-scbd-103636-2",
-   "organism": "",
-   "name": "Potato with altered starch quality",
-   "traits": [
-    "Amylose and amylopectin ratio"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1036511": {
-   "id": "bch-lmo-scbd-103651-1",
-   "organism": "",
-   "name": "Potato with modified starch composition",
-   "traits": [
-    "Amylose and amylopectin ratio",
-    "Imidazolinone"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1151312": {
-   "id": "bch-lmo-scbd-115131-2",
-   "organism": "",
-   "name": "Maize with altered growth and tolerance to herbicides",
-   "traits": [
-    "Cellulose",
-    "Lignin",
-    "Glufosinate",
-    "Cold / Heat",
-    "Drought",
-    "Growth rate",
-    "Reproduction",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "MON001018MON001637": {
-   "id": "MON-ØØ1Ø1-8 × MON-ØØ163-7",
-   "organism": "",
-   "name": "MON-ØØ1Ø1-8 × MON-ØØ163-7 - Roundup Ready™ alfalfa",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003164": {
-   "id": "bch-lmo-scbd-100316-4",
-   "organism": "",
-   "name": "Potato modified to synthesise fusion spider silk fragment/ elastin protein",
-   "traits": [
-    "Kanamycin",
-    "Use in industrial applications"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1003078": {
-   "id": "bch-lmo-scbd-100307-8",
-   "organism": "",
-   "name": "Papaya transformed with a viral coat protein that confers resistance to PRSV",
-   "traits": [
-    "Viruses"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1035236": {
-   "id": "bch-lmo-scbd-103523-6",
-   "organism": "",
-   "name": "Maize with altered growth and tolerance to herbicides",
-   "traits": [
-    "Cellulose",
-    "Lignin",
-    "Glufosinate",
-    "Growth rate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1035552": {
-   "id": "bch-lmo-scbd-103555-2",
-   "organism": "",
-   "name": "Potato modified for the production of spider silk protein",
-   "traits": [
-    "Production of medical or pharmaceutical compounds (human or animal)",
-    "Kanamycin",
-    "Use in industrial applications"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1036286": {
-   "id": "bch-lmo-scbd-103628-6",
-   "organism": "",
-   "name": "Sorghum with modified levels of vitamin A, zinc and iron",
-   "traits": [
-    "Vitamins"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD154025": {
-   "id": "bch-lmo-scbd-15402-5",
-   "organism": "",
-   "name": "Chicory RM3-3 modified for tolerance to herbicides",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "NMK895939": {
-   "id": "NMK-89593-9",
-   "organism": "",
-   "name": "NMK-89593-9 - New Leaf™ Russet Burbank potato",
+   "name": "NMK-89724-5 - Superior NewLeaf™ potato",
    "traits": [
     "Coleoptera (beetles)",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "NMK896132": {
-   "id": "NMK-89613-2",
+  "BCHLMOSCBD1110841": {
+   "id": "bch-lmo-scbd-111084-1",
    "organism": "",
-   "name": "NMK-89613-2 - Atlantic NewLeaf™ potato",
+   "name": "Potato modified for Potato Leaf Roll Virus resistance",
    "traits": [
-    "Coleoptera (beetles)",
+    "Potato leaf roll virus (PLRV)",
+    "Potato virus Y (PVY)",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1159162": {
-   "id": "bch-lmo-scbd-115916-2",
+  "BCHLMOSCBD1110862": {
+   "id": "bch-lmo-scbd-111086-2",
    "organism": "",
-   "name": "Bt rice",
+   "name": "Potato modified for increased methionine content in leaves and tubers",
    "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Hygromycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1160353": {
-   "id": "bch-lmo-scbd-116035-3",
-   "organism": "",
-   "name": "Drought tolerant sugarcane",
-   "traits": [
-    "Hygromycin",
-    "Kanamycin",
-    "Drought",
-    "Salinity",
-    "Selectable marker genes and reporter genes",
-    "Ripening",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1160381": {
-   "id": "bch-lmo-scbd-116038-1",
-   "organism": "",
-   "name": "Drought tolerant sugarcane",
-   "traits": [
-    "Hygromycin",
-    "Kanamycin",
-    "Drought",
-    "Salinity",
-    "Selectable marker genes and reporter genes",
-    "Ripening",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "FL0000669": {
-   "id": "FLO-ØØØ66-9",
-   "organism": "",
-   "name": "FLO-ØØØ66-9 - Long vase life carnation",
-   "traits": [
-    "Sulfonylurea",
-    "Ripening"
-   ],
-   "developer": ""
-  },
-  "FL0000041": {
-   "id": "FLO-ØØØØ4-1",
-   "organism": "",
-   "name": "FLO-ØØØØ4-1 - Moondust™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0000153": {
-   "id": "FLO-ØØØ15-3",
-   "organism": "",
-   "name": "FLO-ØØØ15-3 - Moondust™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0000164": {
-   "id": "FLO-ØØØ16-4",
-   "organism": "",
-   "name": "FLO-ØØØ16-4 - Moondust™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "NMK891676": {
-   "id": "NMK-89167-6",
-   "organism": "",
-   "name": "NMK-89167-6 - New Leaf™ Russet Burbank potato",
-   "traits": [
-    "Coleoptera (beetles)",
+    "Protein and amino acids",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "NMK891755": {
-   "id": "NMK-89175-5",
+  "BCHLMOSCBD1110892": {
+   "id": "bch-lmo-scbd-111089-2",
    "organism": "",
-   "name": "NMK-89175-5 - New Leaf™ Russet Burbank potato",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "ACSZM0054": {
-   "id": "ACS-ZMØØ5-4",
-   "organism": "",
-   "name": "ACS-ZMØØ5-4 - InVigor™ maize",
-   "traits": [
-    "Glufosinate",
-    "Ampicillin",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "MON877517MON877012MON877089MON897881": {
-   "id": "MON-87751-7 × MON-877Ø1-2 × MON-877Ø8-9 × MON-89788-1",
-   "organism": "",
-   "name": "MON-87751-7 × MON-877Ø1-2 × MON-877Ø8-9 × MON-89788-1 - Herbicide tolerant insect resistant soybean",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD2603241": {
-   "id": "bch-lmo-scbd-260324-1",
-   "organism": "",
-   "name": "Red fluorescent zebrafish",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Pigmentation / Coloration"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1089021": {
-   "id": "bch-lmo-scbd-108902-1",
-   "organism": "",
-   "name": "Barley modified for increased (1,3-1,4)-β-glucan degradation",
+   "name": "Potato modified for altered starch content",
    "traits": [
     "Carbohydrates",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1090692": {
-   "id": "bch-lmo-scbd-109069-2",
-   "organism": "",
-   "name": "Tobacco modified for antibiotic resistance and GFP expression",
-   "traits": [
-    "Streptomycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1103061": {
-   "id": "bch-lmo-scbd-110306-1",
-   "organism": "",
-   "name": "Maize modified for herbicide tolerance",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "MON948044": {
-   "id": "MON-948Ø4-4",
-   "organism": "",
-   "name": "MON-948Ø4-4 - Short-stature maize",
-   "traits": [
-    "Changes in physiology and/or production"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD154034": {
-   "id": "bch-lmo-scbd-15403-4",
-   "organism": "",
-   "name": "Chicory RM3-4 modified for tolerance to herbicides",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "INIFMAPDF6": {
-   "id": "INI-FMAPDF-6",
-   "organism": "",
-   "name": "INI-FMAPDF-6 - Common Bean modified for fungal resistance",
-   "traits": [
-    "Fungi",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1054812": {
-   "id": "bch-lmo-scbd-105481-2",
+  "BCHLMOSCBD1110902": {
+   "id": "bch-lmo-scbd-111090-2",
    "organism": "",
-   "name": "BXN™ Plus Bollgard™ Cotton",
+   "name": "Potato modified for altered starch content",
    "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Bromoxynil"
+    "Carbohydrates",
+    "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1054822": {
-   "id": "bch-lmo-scbd-105482-2",
+  "BCHLMOSCBD1114701": {
+   "id": "bch-lmo-scbd-111470-1",
    "organism": "",
-   "name": "BXN™ Plus Bollgard™ Cotton",
+   "name": "Potato modified for increased tuber yield",
    "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Bromoxynil"
-   ],
-   "developer": ""
-  },
-  "MON877124": {
-   "id": "MON-87712-4",
-   "organism": "",
-   "name": "MON-87712-4 - Soybean modified for increased yield",
-   "traits": [
+    "Kanamycin",
     "Yield"
    ],
    "developer": ""
   },
-  "DAS242365DAS210235MON889138": {
-   "id": "DAS-24236-5 × DAS-21Ø23-5 × MON-88913-8",
+  "BCHLMOSCBD1116111": {
+   "id": "bch-lmo-scbd-111611-1",
    "organism": "",
-   "name": "DAS-24236-5 × DAS-21Ø23-5 × MON-88913-8 - Widestrike™ Roundup Ready Flex™ cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "ACSGM0086": {
-   "id": "ACS-GMØØ8-6",
-   "organism": "",
-   "name": "ACS-GMØØ8-6 - Herbicide-tolerant soybean",
-   "traits": [
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "SMG368002": {
-   "id": "SMG-368ØØ-2",
-   "organism": "",
-   "name": "SMG-368ØØ-2 - Roundup Ready® Creeping Bentgrass",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1048742": {
-   "id": "bch-lmo-scbd-104874-2",
-   "organism": "",
-   "name": "Rice Modified for Multiple Disease Resistance",
+   "name": "Potato modified for a tolerance against bacterial pathogens",
    "traits": [
     "Bacteria",
-    "Fungi",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1048752": {
-   "id": "bch-lmo-scbd-104875-2",
-   "organism": "",
-   "name": "Rice Modified for Multiple Disease Resistance",
-   "traits": [
-    "Bacteria",
-    "Fungi",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1048794": {
-   "id": "bch-lmo-scbd-104879-4",
-   "organism": "",
-   "name": "Rice Modified for Multiple Disease Resistance",
-   "traits": [
-    "Bacteria",
-    "Fungi",
-    "Sulfonylurea",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1048802": {
-   "id": "bch-lmo-scbd-104880-2",
-   "organism": "",
-   "name": "Rice Modified for Multiple Disease Resistance",
-   "traits": [
-    "Bacteria",
-    "Fungi",
-    "Sulfonylurea",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1048812": {
-   "id": "bch-lmo-scbd-104881-2",
-   "organism": "",
-   "name": "Rice Modified for Multiple Disease Resistance",
-   "traits": [
-    "Bacteria",
-    "Fungi",
-    "Sulfonylurea",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1048891": {
-   "id": "bch-lmo-scbd-104889-1",
-   "organism": "",
-   "name": "Papaya modified for delayed ripening",
-   "traits": [
-    "Kanamycin",
-    "Ripening"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1049422": {
-   "id": "bch-lmo-scbd-104942-2",
-   "organism": "",
-   "name": "ARSOlux Biosensor",
-   "traits": [
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHTRGLMOSCBD2749681": {
-   "id": "bchtrg-lmo-scbd-274968-1",
-   "organism": "",
-   "name": "PBR Cowpea",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Insects",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHTRGLMOSCBD2701582": {
-   "id": "bchtrg-lmo-scbd-270158-2",
-   "organism": "",
-   "name": "Kumu",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Insects",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Changes in physiology and/or production",
-    "Growth rate"
-   ],
-   "developer": ""
-  },
-  "MON889138": {
-   "id": "MON-88913-8",
-   "organism": "",
-   "name": "MON-88913-8",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Insects",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides"
-   ],
-   "developer": ""
-  },
-  "167": {
-   "id": "167",
-   "organism": "",
-   "name": "167 - Spirillum Cocci",
-   "traits": [
-    "Resistance to antibiotics",
-    "Ampicillin",
-    "Changes in physiology and/or production",
-    "Growth rate"
-   ],
-   "developer": ""
-  },
-  "BCHTRGLMOSCBD2605041": {
-   "id": "bchtrg-lmo-scbd-260504-1",
-   "organism": "",
-   "name": "Portmore Mosquito",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Insects",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Diptera (flies)",
-    "Hessian fly (Mayetiola destructor)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Changes in physiology and/or production",
-    "Growth rate"
-   ],
-   "developer": ""
-  },
-  "BCHTRGLMOSCBD2581451": {
-   "id": "bchtrg-lmo-scbd-258145-1",
-   "organism": "",
-   "name": "MON108",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Changes in physiology and/or production",
-    "Growth rate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1157001": {
-   "id": "bch-lmo-scbd-115700-1",
-   "organism": "",
-   "name": "Barley modified for the production of LL-37 peptide",
-   "traits": [
-    "Production of medical or pharmaceutical compounds (human or animal)",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "FL0406863": {
-   "id": "FLO-4Ø686-3",
-   "organism": "",
-   "name": "FLO-4Ø686-3 - Moonstrike™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Chlorsulfuron",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0406209": {
-   "id": "FLO-4Ø62Ø-9",
-   "organism": "",
-   "name": "FLO-4Ø62Ø-9 - Moonburst™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Chlorsulfuron",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1155641": {
-   "id": "bch-lmo-scbd-115564-1",
-   "organism": "",
-   "name": "Vectormune® AI",
-   "traits": [
-    "Vaccines"
-   ],
-   "developer": ""
-  },
-  "CTC910876": {
-   "id": "CTC-91Ø87-6",
-   "organism": "",
-   "name": "CTC-91Ø87-6 - Insect resistant sugarcane",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1161571": {
-   "id": "bch-lmo-scbd-116157-1",
-   "organism": "",
-   "name": "ALVAC‐HIV Vaccine",
-   "traits": [
-    "Vaccines"
-   ],
-   "developer": ""
-  },
-  "MON874198": {
-   "id": "MON-87419-8",
-   "organism": "",
-   "name": "MON-87419-8 - Dicamba and Glufosinate Tolerant Maize",
-   "traits": [
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1090702": {
-   "id": "bch-lmo-scbd-109070-2",
-   "organism": "",
-   "name": "Sugar beet modified for herbicide tolerance",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1118704": {
-   "id": "bch-lmo-scbd-111870-4",
-   "organism": "",
-   "name": "Sugarbeet modified for herbicide tolerance",
-   "traits": [
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1107332": {
-   "id": "bch-lmo-scbd-110733-2",
-   "organism": "",
-   "name": "Sugarbeet modified for resistance to the Beet Necrotic Yellow Vein Virus",
-   "traits": [
-    "Viruses",
-    "Beet necrotic yellow virus (BNYV)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1018763": {
-   "id": "bch-lmo-scbd-101876-3",
-   "organism": "",
-   "name": "SBVR111 rhizomania resistant sugar beet",
-   "traits": [
-    "Viruses",
-    "Beet necrotic yellow virus (BNYV)"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1118743": {
-   "id": "bch-lmo-scbd-111874-3",
-   "organism": "",
-   "name": "Sugarbeet modified for herbicide tolerance",
-   "traits": [
-    "Glufosinate",
     "Kanamycin",
     "Neomycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1118813": {
-   "id": "bch-lmo-scbd-111881-3",
+  "SPS00J787": {
+   "id": "SPS-ØØJ78-7",
    "organism": "",
-   "name": "Sugarbeet modified for herbicide and fungus resistance",
-   "traits": [
-    "Fungi",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1107322": {
-   "id": "bch-lmo-scbd-110732-2",
-   "organism": "",
-   "name": "Sugarbeet modified for resistance to the Beet Necrotic Yellow Vein Virus",
-   "traits": [
-    "Viruses",
-    "Beet necrotic yellow virus (BNYV)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "NMK898123": {
-   "id": "NMK-89812-3",
-   "organism": "",
-   "name": "NMK-89812-3 - New Leaf™ Russet Burbank potato",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "MON001795": {
-   "id": "MON-ØØ179-5",
-   "organism": "",
-   "name": "MON-ØØ179-5 - Reduced Lignin Alfalfa",
-   "traits": [
-    "Lignin"
-   ],
-   "developer": ""
-  },
-  "NMK895761": {
-   "id": "NMK-89576-1",
-   "organism": "",
-   "name": "NMK-89576-1 - Superior NewLeaf™ potato",
-   "traits": [
-    "Coleoptera (beetles)"
-   ],
-   "developer": ""
-  },
-  "NMK891709": {
-   "id": "NMK-8917Ø-9",
-   "organism": "",
-   "name": "NMK-8917Ø-9 - Atlantic NewLeaf™ potato",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "NMK897616": {
-   "id": "NMK-89761-6",
-   "organism": "",
-   "name": "NMK-89761-6 - Atlantic NewLeaf™ potato",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "MON899242": {
-   "id": "MON-89924-2",
-   "organism": "",
-   "name": "MON-89924-2 - Bollgard™ cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "DKB897905": {
-   "id": "DKB-8979Ø-5",
-   "organism": "",
-   "name": "DKB-8979Ø-5 - Herbicide-tolerant maize",
-   "traits": [
-    "Glufosinate",
-    "Ampicillin"
-   ],
-   "developer": ""
-  },
-  "DD0260053": {
-   "id": "DD-Ø26ØØ5-3",
-   "organism": "",
-   "name": "DD-Ø26ØØ5-3 - High oleic acid soybean",
-   "traits": [
-    "Lipid and fatty acids",
-    "Omega-3 fatty acids (e.g. DHA)"
-   ],
-   "developer": ""
-  },
-  "DKB896149": {
-   "id": "DKB-89614-9",
-   "organism": "",
-   "name": "DKB-89614-9 - Bt Xtra™ maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "DAS242365DAS210235MON014452": {
-   "id": "DAS-24236-5 × DAS-21Ø23-5 × MON-Ø1445-2",
-   "organism": "",
-   "name": "DAS-24236-5 × DAS-21Ø23-5 × MON-Ø1445-2 - WideStrike™ Roundup Ready™ cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Streptomycin"
-   ],
-   "developer": ""
-  },
-  "DD01951A7": {
-   "id": "DD-Ø1951A-7",
-   "organism": "",
-   "name": "DD-Ø1951A-7 - Herbicide-tolerant cotton",
-   "traits": [
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "PH0006789": {
-   "id": "PH-ØØØ678-9",
-   "organism": "",
-   "name": "PH-ØØØ678-9 - Male-sterile, herbicide-tolerant maize",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "PHMON8092": {
-   "id": "PH-MON8Ø9-2",
-   "organism": "",
-   "name": "PH-MON8Ø9-2 - Insect-resistant maize MON809",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Glyphosate",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "PH0006802": {
-   "id": "PH-ØØØ68Ø-2",
-   "organism": "",
-   "name": "PH-ØØØ68Ø-2 - Male-sterile, herbicide-tolerant maize",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "NMK896751": {
-   "id": "NMK-89675-1",
-   "organism": "",
-   "name": "NMK-89675-1 - New Leaf™ Russet Burbank potato",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "FL0114003": {
-   "id": "FLO-114ØØ-3",
-   "organism": "",
-   "name": "FLO-114ØØ-3 - Moonshade™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0406446": {
-   "id": "FLO-4Ø644-6",
-   "organism": "",
-   "name": "FLO-4Ø644-6 - Moonlite™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0119886": {
-   "id": "FLO-11988-6",
-   "organism": "",
-   "name": "FLO-11988-6 - Moonshade™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "FL0119594": {
-   "id": "FLO-11959-4",
-   "organism": "",
-   "name": "FLO-11959-4 - Moonshade™ carnation",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "MON893831": {
-   "id": "MON-89383-1",
-   "organism": "",
-   "name": "MON-89383-1 - Roundup Ready™ cotton",
-   "traits": [
-    "Glyphosate",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1078672": {
-   "id": "bch-lmo-scbd-107867-2",
-   "organism": "",
-   "name": "Prototheca moriformis modified for the synthesis of biofuel",
-   "traits": [
-    "Lipid and fatty acids"
-   ],
-   "developer": ""
-  },
-  "SPS00J552": {
-   "id": "SPS-ØØJ55-2",
-   "organism": "",
-   "name": "SPS-ØØJ55-2 - Innate™ Atlantic Potato",
+   "name": "SPS-ØØJ78-7 - Innate™ Atlantic Potato",
    "traits": [
     "Pigmentation / Coloration",
     "Protein and amino acids"
+   ],
+   "developer": ""
+  },
+  "SPS00G119": {
+   "id": "SPS-ØØG11-9",
+   "organism": "",
+   "name": "SPS-ØØG11-9 - Innate™ G Potato",
+   "traits": [
+    "Pigmentation / Coloration",
+    "Protein and amino acids"
+   ],
+   "developer": ""
+  },
+  "SPS00H379": {
+   "id": "SPS-ØØH37-9",
+   "organism": "",
+   "name": "SPS-ØØH37-9 - Innate™ H Potato",
+   "traits": [
+    "Pigmentation / Coloration",
+    "Protein and amino acids"
+   ],
+   "developer": ""
+  },
+  "SPS00H504": {
+   "id": "SPS-ØØH5Ø-4",
+   "organism": "",
+   "name": "SPS-ØØH50-4 - Innate™ H Potato",
+   "traits": [
+    "Pigmentation / Coloration",
+    "Protein and amino acids"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1119731": {
+   "id": "bch-lmo-scbd-111973-1",
+   "organism": "",
+   "name": "Pexa-Vec Vaccine",
+   "traits": [
+    "Vaccines"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110682": {
+   "id": "bch-lmo-scbd-111068-2",
+   "organism": "",
+   "name": "Potato modified for altered fructan metabolism",
+   "traits": [
+    "Carbohydrates",
+    "Hygromycin",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110691": {
+   "id": "bch-lmo-scbd-111069-1",
+   "organism": "",
+   "name": "Potato modified for altered fructan metabolism",
+   "traits": [
+    "Carbohydrates",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110711": {
+   "id": "bch-lmo-scbd-111071-1",
+   "organism": "",
+   "name": "Potato modified for increased gibberellin production",
+   "traits": [
+    "Kanamycin",
+    "Growth rate"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110721": {
+   "id": "bch-lmo-scbd-111072-1",
+   "organism": "",
+   "name": "Potato modified for decreased gibberellin production",
+   "traits": [
+    "Kanamycin",
+    "Growth rate"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110781": {
+   "id": "bch-lmo-scbd-111078-1",
+   "organism": "",
+   "name": "Potato modified for altered phytochrome B expression",
+   "traits": [
+    "Flavonoids (e.g. anthocyanin)",
+    "Pigmentation / Coloration",
+    "Kanamycin",
+    "Streptomycin",
+    "Growth rate",
+    "Photoperiod response",
+    "Yield"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110801": {
+   "id": "bch-lmo-scbd-111080-1",
+   "organism": "",
+   "name": "Potato modified for altered amylose content",
+   "traits": [
+    "Amylose and amylopectin ratio",
+    "Carbohydrates",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1110821": {
+   "id": "bch-lmo-scbd-111082-1",
+   "organism": "",
+   "name": "Potato modified for 2-deoxyglucose resistance",
+   "traits": [
+    "Kanamycin",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON874277DAS591227": {
+   "id": "MON-87427-7 × DAS-59122-7",
+   "organism": "",
+   "name": "MON-87427-7 × DAS-59122-7 - Insect resistant, herbicide tolerant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON874277MON880173": {
+   "id": "MON-87427-7 × MON-88Ø17-3",
+   "organism": "",
+   "name": "MON-87427-7 × MON-88Ø17-3 - Insect resistant, Herbicide tolerant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON874277MON890343": {
+   "id": "MON-87427-7 × MON-89Ø34-3",
+   "organism": "",
+   "name": "MON-87427-7 × MON-89Ø34-3 - Insect resistant Herbicide tolerant Maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON874604MON880173": {
+   "id": "MON-8746Ø-4 × MON-88Ø17-3",
+   "organism": "",
+   "name": "MON-8746Ø-4 × MON-88Ø17-3 - Insect resistant, drought and herbicide tolerant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Cold / Heat",
+    "Drought"
    ],
    "developer": ""
   },
@@ -3766,174 +2500,177 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1031034": {
-   "id": "bch-lmo-scbd-103103-4",
+  "BCHLMOSCBD1092141": {
+   "id": "bch-lmo-scbd-109214-1",
    "organism": "",
-   "name": "Potato producing vaccine against cholera",
+   "name": "Wheat modified for low celiac-toxic epitope content",
    "traits": [
-    "Vaccines",
-    "Kanamycin"
+    "Protein and amino acids"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1030282": {
-   "id": "bch-lmo-scbd-103028-2",
+  "BCHLMOSCBD1092221": {
+   "id": "bch-lmo-scbd-109222-1",
    "organism": "",
-   "name": "Garden Pea modified for the expression of a single chain antibody (scFv) in the seed",
+   "name": "Maize modified for biofortification",
    "traits": [
-    "Antibodies and antigens"
+    "Vitamins"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1028912": {
-   "id": "bch-lmo-scbd-102891-2",
+  "BCHLMOSCBD1093601": {
+   "id": "bch-lmo-scbd-109360-1",
    "organism": "",
-   "name": "Wheat modified for increased protein content",
+   "name": "Pea modified for alpha-amylase expression",
    "traits": [
-    "Protein and amino acids",
-    "Glufosinate",
-    "Ampicillin"
+    "Carbohydrates",
+    "Glufosinate"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1021414": {
-   "id": "bch-lmo-scbd-102141-4",
+  "BCHLMOSCBD1093651": {
+   "id": "bch-lmo-scbd-109365-1",
    "organism": "",
-   "name": "Poplar with modified lignin",
+   "name": "Maize modified for insect resistance and herbicide tolerance",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "CIEADBB65": {
+   "id": "CIE-ADBB6-5",
+   "organism": "",
+   "name": "CIE-ADBB6-5 - Bitter orange modified to express human defensin",
+   "traits": [
+    "Bacteria"
+   ],
+   "developer": ""
+  },
+  "CIEADBB76": {
+   "id": "CIE-ADBB7-6",
+   "organism": "",
+   "name": "CIE-ADBB7-6 - Bitter orange modified to express human lysozyme",
+   "traits": [
+    "Bacteria"
+   ],
+   "developer": ""
+  },
+  "CIEADBB87": {
+   "id": "CIE-ADBB8-7",
+   "organism": "",
+   "name": "CIE-ADBB8-7 - Bitter orange modified to express human defensin and lysozyme",
+   "traits": [
+    "Bacteria",
+    "Fungi"
+   ],
+   "developer": ""
+  },
+  "MON001795MON001018": {
+   "id": "MON-ØØ179-5 × MON-ØØ1Ø1-8",
+   "organism": "",
+   "name": "MON-ØØ179-5 × MON-ØØ1Ø1-8 - Herbicide tolerant, reduced ligning alfalfa",
    "traits": [
     "Lignin",
-    "Hygromycin"
+    "Glyphosate"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1028926": {
-   "id": "bch-lmo-scbd-102892-6",
+  "FGN01A215": {
+   "id": "FGN-Ø1A21-5",
    "organism": "",
-   "name": "High-protein, antibiotic and herbicide resistant wheat SUTAP60",
+   "name": "FGN-Ø1A21-5 - Eucalyptus modified for increased growth and yield",
    "traits": [
-    "Carbohydrates",
-    "Protein and amino acids",
-    "Glufosinate",
-    "Ampicillin"
-   ],
-   "developer": ""
-  },
-  "NMK897245": {
-   "id": "NMK-89724-5",
-   "organism": "",
-   "name": "NMK-89724-5 - Superior NewLeaf™ potato",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1151812": {
-   "id": "bch-lmo-scbd-115181-2",
-   "organism": "",
-   "name": "Gypsophila modified for altered flower colour",
-   "traits": [
-    "Flavonoids (e.g. anthocyanin)",
-    "Pigmentation / Coloration",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1153401": {
-   "id": "bch-lmo-scbd-115340-1",
-   "organism": "",
-   "name": "Papaya modified for resistance to Papaya Dieback Disease",
-   "traits": [
-    "Bacteria",
+    "Resistance to antibiotics",
     "Kanamycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
+    "Neomycin",
+    "Changes in physiology and/or production",
+    "Yield",
+    "Changes in quality and/or metabolite content",
+    "Cellulose",
+    "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1132281": {
-   "id": "bch-lmo-scbd-113228-1",
+  "BCHLMOSCBD1114661": {
+   "id": "bch-lmo-scbd-111466-1",
    "organism": "",
-   "name": "Telomelysin®",
+   "name": "Potato modified for increased tuber yield",
    "traits": [
-    "Changes in physiology and/or production"
+    "Kanamycin",
+    "Yield"
    ],
    "developer": ""
   },
-  "MON874277MON880173DAS591227": {
-   "id": "MON-87427-7 × MON-88Ø17-3 × DAS-59122-7",
+  "BCHLMOSCBD1114671": {
+   "id": "bch-lmo-scbd-111467-1",
    "organism": "",
-   "name": "MON-87427-7 × MON-88Ø17-3 × DAS-59122-7 - Insect resistant, herbicide tolerant maize",
+   "name": "Potato modified for increased tuber yield",
    "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
+    "Kanamycin",
+    "Yield"
    ],
    "developer": ""
   },
-  "MON874277MON890343DAS591227": {
-   "id": "MON-87427-7 × MON-89Ø34-3 × DAS-59122-7",
+  "BCHLMOSCBD1116131": {
+   "id": "bch-lmo-scbd-111613-1",
    "organism": "",
-   "name": "MON-87427-7 × MON-89Ø34-3 × DAS-59122-7 - Insect resistant, herbicide tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1063341": {
-   "id": "bch-lmo-scbd-106334-1",
-   "organism": "",
-   "name": "Potato modified for antimicrobial activity",
-   "traits": [
-    "Bacteria",
-    "Fungi",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD450494": {
-   "id": "bch-lmo-scbd-45049-4",
-   "organism": "",
-   "name": "Canarypox virus ALVAC strain containing the FeLV-env, FeLV-gag and FeLV-pol genes from the feline leukemia virus",
-   "traits": [
-    "Viruses"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1126091": {
-   "id": "bch-lmo-scbd-112609-1",
-   "organism": "",
-   "name": "Cassava modified for reduced starch metabolism",
+   "name": "Potato modified for reduced sucrose synthesis",
    "traits": [
     "Carbohydrates",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
+    "Kanamycin",
+    "Neomycin"
    ],
    "developer": ""
   },
-  "SYNIR6045SYN053071": {
-   "id": "SYN-IR6Ø4-5 × SYN-Ø53Ø7-1",
+  "BCHLMOSCBD1116142": {
+   "id": "bch-lmo-scbd-111614-2",
    "organism": "",
-   "name": "SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 - Insect resistant maize",
+   "name": "Petunia with a modified flower colour",
    "traits": [
-    "Coleoptera (beetles)",
+    "Pigmentation / Coloration",
+    "Kanamycin",
+    "Neomycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1116152": {
+   "id": "bch-lmo-scbd-111615-2",
+   "organism": "",
+   "name": "Potato modified for increased tuber weight",
+   "traits": [
+    "Kanamycin",
+    "Yield"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1116162": {
+   "id": "bch-lmo-scbd-111616-2",
+   "organism": "",
+   "name": "Potato modified for increased tuber weight",
+   "traits": [
+    "Kanamycin",
+    "Yield"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1116172": {
+   "id": "bch-lmo-scbd-111617-2",
+   "organism": "",
+   "name": "Potato modified for increased specific density",
+   "traits": [
+    "Kanamycin",
+    "Yield"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1103031": {
+   "id": "bch-lmo-scbd-110303-1",
+   "organism": "",
+   "name": "Maize modified for insect resistance and herbicide tolerance",
+   "traits": [
     "Lepidoptera (butterflies and moths)",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SEM0ZW207": {
-   "id": "SEM-ØZW2Ø-7",
-   "organism": "",
-   "name": "SEM-ØZW2Ø-7 - Virus-resistant squash",
-   "traits": [
-    "Watermelon mosaic virus-2 (WMV2)",
-    "Zucchini yellow mosaic virus (ZYMV)",
-    "Kanamycin"
+    "Glyphosate"
    ],
    "developer": ""
   },
@@ -4016,6 +2753,38 @@
    ],
    "developer": ""
   },
+  "BCHLMOSCBD1151812": {
+   "id": "bch-lmo-scbd-115181-2",
+   "organism": "",
+   "name": "Gypsophila modified for altered flower colour",
+   "traits": [
+    "Flavonoids (e.g. anthocyanin)",
+    "Pigmentation / Coloration",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1153401": {
+   "id": "bch-lmo-scbd-115340-1",
+   "organism": "",
+   "name": "Papaya modified for resistance to Papaya Dieback Disease",
+   "traits": [
+    "Bacteria",
+    "Kanamycin",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1132281": {
+   "id": "bch-lmo-scbd-113228-1",
+   "organism": "",
+   "name": "Telomelysin®",
+   "traits": [
+    "Changes in physiology and/or production"
+   ],
+   "developer": ""
+  },
   "BCHLMOSCBD153924": {
    "id": "bch-lmo-scbd-15392-4",
    "organism": "",
@@ -4024,25 +2793,6 @@
     "Coleoptera (beetles)",
     "Potato leaf roll virus (PLRV)",
     "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "MON718004": {
-   "id": "MON-718ØØ-4",
-   "organism": "",
-   "name": "MON-718ØØ-4 - Roundup Ready™ wheat",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "DAS062758": {
-   "id": "DAS-Ø6275-8",
-   "organism": "",
-   "name": "DAS-Ø6275-8 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate"
    ],
    "developer": ""
   },
@@ -4130,308 +2880,126 @@
    ],
    "developer": ""
   },
-  "IFD264072": {
-   "id": "IFD-264Ø7-2",
+  "BCHLMOSCBD1122581": {
+   "id": "bch-lmo-scbd-112258-1",
    "organism": "",
-   "name": "IFD-264Ø7-2 - Moonvelvet carnation",
+   "name": "Petunia modified for altered flower colour",
    "traits": [
-    "Antioxidants",
-    "Flavonoids (e.g. anthocyanin)",
     "Pigmentation / Coloration",
-    "Chlorsulfuron",
-    "Sulfonylurea"
+    "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1047721": {
-   "id": "bch-lmo-scbd-104772-1",
+  "BCHLMOSCBD1126091": {
+   "id": "bch-lmo-scbd-112609-1",
    "organism": "",
-   "name": "Rice modified for Ultraviolet- B radiation sensitivity",
+   "name": "Cassava modified for reduced starch metabolism",
    "traits": [
-    "Tolerance to abiotic stress",
-    "Other"
+    "Carbohydrates",
+    "Hygromycin",
+    "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1043181": {
-   "id": "bch-lmo-scbd-104318-1",
+  "SYNIR6045SYN053071": {
+   "id": "SYN-IR6Ø4-5 × SYN-Ø53Ø7-1",
    "organism": "",
-   "name": "Flax modified for improved ability to bind heavy metals",
+   "name": "SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 - Insect resistant maize",
    "traits": [
-    "Bioremediation"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1047712": {
-   "id": "bch-lmo-scbd-104771-2",
-   "organism": "",
-   "name": "Rice modified for Ultraviolet- B radiation resistance",
-   "traits": [
-    "Tolerance to abiotic stress",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1089091": {
-   "id": "bch-lmo-scbd-108909-1",
-   "organism": "",
-   "name": "Rubber tree modified to express Human atrial natriuretic factor",
-   "traits": [
-    "Production of medical or pharmaceutical compounds (human or animal)"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1089121": {
-   "id": "bch-lmo-scbd-108912-1",
-   "organism": "",
-   "name": "Rubber tree modified to express the scFv4715 antibody fragment",
-   "traits": [
-    "Antibodies and antigens"
-   ],
-   "developer": ""
-  },
-  "AAT709AA4AAT0245F3": {
-   "id": "AAT-7Ø9AA-4 × AAT-Ø245F-3",
-   "organism": "",
-   "name": "AAT-7Ø9AA-4 × AAT-Ø245F-3 - Cowpea resistant to maruca pod borer",
-   "traits": [
-    "Resistance to diseases and pests",
+    "Coleoptera (beetles)",
     "Lepidoptera (butterflies and moths)",
-    "Resistance to antibiotics",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1117481": {
+   "id": "bch-lmo-scbd-111748-1",
+   "organism": "",
+   "name": "Grape vine modified for the expression of a marker gene",
+   "traits": [
     "Kanamycin",
     "Neomycin",
     "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1145551": {
-   "id": "bch-lmo-scbd-114555-1",
+  "BCHLMOSCBD1117501": {
+   "id": "bch-lmo-scbd-111750-1",
    "organism": "",
-   "name": "Cisgenic barley with improved phytase activity",
+   "name": "Grape vine modified for resistance to fungal pathogens",
    "traits": [
-    "Protein and amino acids",
-    "Vitamins"
+    "Fungi",
+    "Kanamycin",
+    "Neomycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1147042": {
-   "id": "bch-lmo-scbd-114704-2",
+  "BCHLMOSCBD1117511": {
+   "id": "bch-lmo-scbd-111751-1",
    "organism": "",
-   "name": "Cassava modified for high starch yield, increased photosynthetic capacity, and ACMV resistance",
+   "name": "Grape vine modified for resistance to fungal pathogens",
    "traits": [
-    "Viruses",
-    "Carbohydrates",
-    "Hygromycin",
-    "Cold / Heat",
-    "Selectable marker genes and reporter genes",
-    "Growth rate",
-    "Yield",
-    "Other"
+    "Fungi",
+    "Kanamycin",
+    "Neomycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1147053": {
-   "id": "bch-lmo-scbd-114705-3",
+  "BCHLMOSCBD1078672": {
+   "id": "bch-lmo-scbd-107867-2",
    "organism": "",
-   "name": "Cassava modified for increased starch yield, elevated photosynthesis, and ACMV resistance",
+   "name": "Prototheca moriformis modified for the synthesis of biofuel",
    "traits": [
-    "Viruses",
-    "Carbohydrates",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes",
-    "Growth rate",
-    "Yield",
-    "Other"
+    "Lipid and fatty acids"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1147062": {
-   "id": "bch-lmo-scbd-114706-2",
+  "SPS00J552": {
+   "id": "SPS-ØØJ55-2",
    "organism": "",
-   "name": "Cassava modified for high starch yield, increased photosynthetic capacity, and ACMV resistance",
+   "name": "SPS-ØØJ55-2 - Innate™ Atlantic Potato",
    "traits": [
-    "Carbohydrates",
-    "Hygromycin",
-    "Cold / Heat",
-    "Growth rate",
-    "Photoperiod response",
-    "Yield",
-    "Other"
+    "Pigmentation / Coloration",
+    "Protein and amino acids"
    ],
    "developer": ""
   },
-  "TICAR2335": {
-   "id": "TIC-AR233-5",
+  "BCHLMOSCBD1016167": {
+   "id": "bch-lmo-scbd-101616-7",
    "organism": "",
-   "name": "TIC-AR233-5 - Potato Virus Y-resistant Potato",
-   "traits": [
-    "Potato virus Y (PVY)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1150641": {
-   "id": "bch-lmo-scbd-115064-1",
-   "organism": "",
-   "name": "VECTORMUNE® ND",
+   "name": "Proteqflu-Te - equine influenza vaccine",
    "traits": [
     "Vaccines"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1151341": {
-   "id": "bch-lmo-scbd-115134-1",
+  "BCHLMOSCBD489726": {
+   "id": "bch-lmo-scbd-48972-6",
    "organism": "",
-   "name": "Poplar with modified lignin",
+   "name": "Marek's disease virus modified for the expression of NDV-F protein",
    "traits": [
-    "Lignin",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
+    "Vaccines"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1151401": {
-   "id": "bch-lmo-scbd-115140-1",
+  "BCHLMOSCBD1015973": {
+   "id": "bch-lmo-scbd-101597-3",
    "organism": "",
-   "name": "Viral resistant cassava with increased levels of zinc and iron",
+   "name": "High-protein, herbicide resistant Barley HOSUT",
    "traits": [
-    "Viruses",
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1151411": {
-   "id": "bch-lmo-scbd-115141-1",
-   "organism": "",
-   "name": "Cassava modified for increased levels of iron and zinc",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1151421": {
-   "id": "bch-lmo-scbd-115142-1",
-   "organism": "",
-   "name": "Cassava modified for increased levels of iron and zinc",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1151432": {
-   "id": "bch-lmo-scbd-115143-2",
-   "organism": "",
-   "name": "Cassava brown streak disease-resistant cassava",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Viruses",
-    "Resistance to antibiotics",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1151441": {
-   "id": "bch-lmo-scbd-115144-1",
-   "organism": "",
-   "name": "Viral resistant cassava with increased levels of zinc and iron",
-   "traits": [
-    "Viruses",
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "TAM662745": {
-   "id": "TAM-66274-5",
-   "organism": "",
-   "name": "TAM-66274-5 - Ultra-low gossypol cottonseed",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SHD037016": {
-   "id": "SHD-Ø37Ø1-6",
-   "organism": "",
-   "name": "SHD-03701-6 - Rose modified for mauve colouration (Rose OS10033701)",
-   "traits": [
-    "Flavonoids (e.g. anthocyanin)",
-    "Pigmentation / Coloration",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SHD061013": {
-   "id": "SHD-Ø61Ø1-3",
-   "organism": "",
-   "name": "SHD-06101-3 - Rose modified for purple colouration (OS10036101)",
-   "traits": [
-    "Flavonoids (e.g. anthocyanin)",
-    "Pigmentation / Coloration",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON159857MON887013MON889138": {
-   "id": "MON-15985-7 × MON-887Ø1-3 × MON-88913-8",
-   "organism": "",
-   "name": "MON-15985-7 × MON-887Ø1-3 × MON-88913-8 - Insect resistant, Herbicide tolerant Cotton",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Resistance to herbicides",
+    "Carbohydrates",
     "Glufosinate",
-    "Glyphosate",
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Streptomycin"
+    "Yield"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1089051": {
-   "id": "bch-lmo-scbd-108905-1",
+  "BCHLMOSCBD1016115": {
+   "id": "bch-lmo-scbd-101611-5",
    "organism": "",
-   "name": "Barley modified for increased fungal resistance",
+   "name": "Potato with altered starch content",
    "traits": [
-    "Fungi",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1089061": {
-   "id": "bch-lmo-scbd-108906-1",
-   "organism": "",
-   "name": "Rubber tree modified to express a reporter gene",
-   "traits": [
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1089082": {
-   "id": "bch-lmo-scbd-108908-2",
-   "organism": "",
-   "name": "Rubber tree modified to express Human Protamine 1",
-   "traits": [
-    "Production of medical or pharmaceutical compounds (human or animal)"
+    "Amylose and amylopectin ratio",
+    "Sulfonylurea"
    ],
    "developer": ""
   },
@@ -4614,170 +3182,6 @@
    "traits": [
     "Chloramphenicol",
     "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1117481": {
-   "id": "bch-lmo-scbd-111748-1",
-   "organism": "",
-   "name": "Grape vine modified for the expression of a marker gene",
-   "traits": [
-    "Kanamycin",
-    "Neomycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1117501": {
-   "id": "bch-lmo-scbd-111750-1",
-   "organism": "",
-   "name": "Grape vine modified for resistance to fungal pathogens",
-   "traits": [
-    "Fungi",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1117511": {
-   "id": "bch-lmo-scbd-111751-1",
-   "organism": "",
-   "name": "Grape vine modified for resistance to fungal pathogens",
-   "traits": [
-    "Fungi",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1122581": {
-   "id": "bch-lmo-scbd-112258-1",
-   "organism": "",
-   "name": "Petunia modified for altered flower colour",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1119731": {
-   "id": "bch-lmo-scbd-111973-1",
-   "organism": "",
-   "name": "Pexa-Vec Vaccine",
-   "traits": [
-    "Vaccines"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110682": {
-   "id": "bch-lmo-scbd-111068-2",
-   "organism": "",
-   "name": "Potato modified for altered fructan metabolism",
-   "traits": [
-    "Carbohydrates",
-    "Hygromycin",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110691": {
-   "id": "bch-lmo-scbd-111069-1",
-   "organism": "",
-   "name": "Potato modified for altered fructan metabolism",
-   "traits": [
-    "Carbohydrates",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110711": {
-   "id": "bch-lmo-scbd-111071-1",
-   "organism": "",
-   "name": "Potato modified for increased gibberellin production",
-   "traits": [
-    "Kanamycin",
-    "Growth rate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110721": {
-   "id": "bch-lmo-scbd-111072-1",
-   "organism": "",
-   "name": "Potato modified for decreased gibberellin production",
-   "traits": [
-    "Kanamycin",
-    "Growth rate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110781": {
-   "id": "bch-lmo-scbd-111078-1",
-   "organism": "",
-   "name": "Potato modified for altered phytochrome B expression",
-   "traits": [
-    "Flavonoids (e.g. anthocyanin)",
-    "Pigmentation / Coloration",
-    "Kanamycin",
-    "Streptomycin",
-    "Growth rate",
-    "Photoperiod response",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110801": {
-   "id": "bch-lmo-scbd-111080-1",
-   "organism": "",
-   "name": "Potato modified for altered amylose content",
-   "traits": [
-    "Amylose and amylopectin ratio",
-    "Carbohydrates",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110821": {
-   "id": "bch-lmo-scbd-111082-1",
-   "organism": "",
-   "name": "Potato modified for 2-deoxyglucose resistance",
-   "traits": [
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON874277DAS591227": {
-   "id": "MON-87427-7 × DAS-59122-7",
-   "organism": "",
-   "name": "MON-87427-7 × DAS-59122-7 - Insect resistant, herbicide tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON874277MON880173": {
-   "id": "MON-87427-7 × MON-88Ø17-3",
-   "organism": "",
-   "name": "MON-87427-7 × MON-88Ø17-3 - Insect resistant, Herbicide tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "MON874277MON890343": {
-   "id": "MON-87427-7 × MON-89Ø34-3",
-   "organism": "",
-   "name": "MON-87427-7 × MON-89Ø34-3 - Insect resistant Herbicide tolerant Maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate"
    ],
    "developer": ""
   },
@@ -5181,295 +3585,6 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1092141": {
-   "id": "bch-lmo-scbd-109214-1",
-   "organism": "",
-   "name": "Wheat modified for low celiac-toxic epitope content",
-   "traits": [
-    "Protein and amino acids"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1092221": {
-   "id": "bch-lmo-scbd-109222-1",
-   "organism": "",
-   "name": "Maize modified for biofortification",
-   "traits": [
-    "Vitamins"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1093601": {
-   "id": "bch-lmo-scbd-109360-1",
-   "organism": "",
-   "name": "Pea modified for alpha-amylase expression",
-   "traits": [
-    "Carbohydrates",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1093651": {
-   "id": "bch-lmo-scbd-109365-1",
-   "organism": "",
-   "name": "Maize modified for insect resistance and herbicide tolerance",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "CIEADBB65": {
-   "id": "CIE-ADBB6-5",
-   "organism": "",
-   "name": "CIE-ADBB6-5 - Bitter orange modified to express human defensin",
-   "traits": [
-    "Bacteria"
-   ],
-   "developer": ""
-  },
-  "CIEADBB76": {
-   "id": "CIE-ADBB7-6",
-   "organism": "",
-   "name": "CIE-ADBB7-6 - Bitter orange modified to express human lysozyme",
-   "traits": [
-    "Bacteria"
-   ],
-   "developer": ""
-  },
-  "CIEADBB87": {
-   "id": "CIE-ADBB8-7",
-   "organism": "",
-   "name": "CIE-ADBB8-7 - Bitter orange modified to express human defensin and lysozyme",
-   "traits": [
-    "Bacteria",
-    "Fungi"
-   ],
-   "developer": ""
-  },
-  "MON001795MON001018": {
-   "id": "MON-ØØ179-5 × MON-ØØ1Ø1-8",
-   "organism": "",
-   "name": "MON-ØØ179-5 × MON-ØØ1Ø1-8 - Herbicide tolerant, reduced ligning alfalfa",
-   "traits": [
-    "Lignin",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "FGN01A215": {
-   "id": "FGN-Ø1A21-5",
-   "organism": "",
-   "name": "FGN-Ø1A21-5 - Eucalyptus modified for increased growth and yield",
-   "traits": [
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Neomycin",
-    "Changes in physiology and/or production",
-    "Yield",
-    "Changes in quality and/or metabolite content",
-    "Cellulose",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1114661": {
-   "id": "bch-lmo-scbd-111466-1",
-   "organism": "",
-   "name": "Potato modified for increased tuber yield",
-   "traits": [
-    "Kanamycin",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1114671": {
-   "id": "bch-lmo-scbd-111467-1",
-   "organism": "",
-   "name": "Potato modified for increased tuber yield",
-   "traits": [
-    "Kanamycin",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110841": {
-   "id": "bch-lmo-scbd-111084-1",
-   "organism": "",
-   "name": "Potato modified for Potato Leaf Roll Virus resistance",
-   "traits": [
-    "Potato leaf roll virus (PLRV)",
-    "Potato virus Y (PVY)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110862": {
-   "id": "bch-lmo-scbd-111086-2",
-   "organism": "",
-   "name": "Potato modified for increased methionine content in leaves and tubers",
-   "traits": [
-    "Protein and amino acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110892": {
-   "id": "bch-lmo-scbd-111089-2",
-   "organism": "",
-   "name": "Potato modified for altered starch content",
-   "traits": [
-    "Carbohydrates",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1110902": {
-   "id": "bch-lmo-scbd-111090-2",
-   "organism": "",
-   "name": "Potato modified for altered starch content",
-   "traits": [
-    "Carbohydrates",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1114701": {
-   "id": "bch-lmo-scbd-111470-1",
-   "organism": "",
-   "name": "Potato modified for increased tuber yield",
-   "traits": [
-    "Kanamycin",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1116111": {
-   "id": "bch-lmo-scbd-111611-1",
-   "organism": "",
-   "name": "Potato modified for a tolerance against bacterial pathogens",
-   "traits": [
-    "Bacteria",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "SPS00J787": {
-   "id": "SPS-ØØJ78-7",
-   "organism": "",
-   "name": "SPS-ØØJ78-7 - Innate™ Atlantic Potato",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Protein and amino acids"
-   ],
-   "developer": ""
-  },
-  "SPS00G119": {
-   "id": "SPS-ØØG11-9",
-   "organism": "",
-   "name": "SPS-ØØG11-9 - Innate™ G Potato",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Protein and amino acids"
-   ],
-   "developer": ""
-  },
-  "SPS00H379": {
-   "id": "SPS-ØØH37-9",
-   "organism": "",
-   "name": "SPS-ØØH37-9 - Innate™ H Potato",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Protein and amino acids"
-   ],
-   "developer": ""
-  },
-  "SPS00H504": {
-   "id": "SPS-ØØH5Ø-4",
-   "organism": "",
-   "name": "SPS-ØØH50-4 - Innate™ H Potato",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Protein and amino acids"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1116131": {
-   "id": "bch-lmo-scbd-111613-1",
-   "organism": "",
-   "name": "Potato modified for reduced sucrose synthesis",
-   "traits": [
-    "Carbohydrates",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1116142": {
-   "id": "bch-lmo-scbd-111614-2",
-   "organism": "",
-   "name": "Petunia with a modified flower colour",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1116152": {
-   "id": "bch-lmo-scbd-111615-2",
-   "organism": "",
-   "name": "Potato modified for increased tuber weight",
-   "traits": [
-    "Kanamycin",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1116162": {
-   "id": "bch-lmo-scbd-111616-2",
-   "organism": "",
-   "name": "Potato modified for increased tuber weight",
-   "traits": [
-    "Kanamycin",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1116172": {
-   "id": "bch-lmo-scbd-111617-2",
-   "organism": "",
-   "name": "Potato modified for increased specific density",
-   "traits": [
-    "Kanamycin",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1103031": {
-   "id": "bch-lmo-scbd-110303-1",
-   "organism": "",
-   "name": "Maize modified for insect resistance and herbicide tolerance",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "MON874604MON880173": {
-   "id": "MON-8746Ø-4 × MON-88Ø17-3",
-   "organism": "",
-   "name": "MON-8746Ø-4 × MON-88Ø17-3 - Insect resistant, drought and herbicide tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Cold / Heat",
-    "Drought"
-   ],
-   "developer": ""
-  },
   "ARSPLMC56": {
    "id": "ARS-PLMC5-6",
    "organism": "",
@@ -5572,15 +3687,6 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1016167": {
-   "id": "bch-lmo-scbd-101616-7",
-   "organism": "",
-   "name": "Proteqflu-Te - equine influenza vaccine",
-   "traits": [
-    "Vaccines"
-   ],
-   "developer": ""
-  },
   "BCHLMOSCBD1021564": {
    "id": "bch-lmo-scbd-102156-4",
    "organism": "",
@@ -5598,36 +3704,6 @@
    "name": "Cold tolerant eucalyptus",
    "traits": [
     "Cold / Heat"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD489726": {
-   "id": "bch-lmo-scbd-48972-6",
-   "organism": "",
-   "name": "Marek's disease virus modified for the expression of NDV-F protein",
-   "traits": [
-    "Vaccines"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1015973": {
-   "id": "bch-lmo-scbd-101597-3",
-   "organism": "",
-   "name": "High-protein, herbicide resistant Barley HOSUT",
-   "traits": [
-    "Carbohydrates",
-    "Glufosinate",
-    "Yield"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1016115": {
-   "id": "bch-lmo-scbd-101611-5",
-   "organism": "",
-   "name": "Potato with altered starch content",
-   "traits": [
-    "Amylose and amylopectin ratio",
-    "Sulfonylurea"
    ],
    "developer": ""
   },
@@ -9218,6 +7294,227 @@
    ],
    "developer": ""
   },
+  "SYNIR6045MON000219": {
+   "id": "SYN-IR6Ø4-5 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-IR6Ø4-5 × MON-ØØØ21-9 - Agrisure™ RW Rootworm-Protected Roundup Ready™ maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "DAS591227DAS015071MON006036": {
+   "id": "DAS-59122-7 × DAS-Ø15Ø7-1 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "DAS-59122-7 × DAS-Ø15Ø7-1 × MON-ØØ6Ø3-6 - Herculex XTRA™ Roundup Ready™ 2 maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON877012MON897881": {
+   "id": "MON-877Ø1-2 × MON-89788-1",
+   "organism": "",
+   "name": "MON-877Ø1-2 × MON-89788-1 - Intacta™ Roundup Ready™ 2 Pro soybean",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "AAT709AA4": {
+   "id": "AAT-7Ø9AA-4",
+   "organism": "",
+   "name": "AAT-7Ø9AA-4 - Pod Borer-resistant cowpea",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "SYNEV1769": {
+   "id": "SYN-EV176-9",
+   "organism": "",
+   "name": "SYN-EV176-9 - NaturGard KnockOut™ maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Glufosinate",
+    "Ampicillin"
+   ],
+   "developer": ""
+  },
+  "MON159857": {
+   "id": "MON-15985-7",
+   "organism": "",
+   "name": "MON-15985-7 - Bollgard II™ cotton",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Resistance to antibiotics",
+    "Kanamycin",
+    "Neomycin",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON014452": {
+   "id": "MON-Ø1445-2",
+   "organism": "",
+   "name": "MON-Ø1445-2 - Roundup Ready™ cotton",
+   "traits": [
+    "Glyphosate",
+    "Kanamycin",
+    "Streptomycin"
+   ],
+   "developer": ""
+  },
+  "BCSGH0025": {
+   "id": "BCS-GHØØ2-5",
+   "organism": "",
+   "name": "BCS-GHØØ2-5 - GlyTol™ Cotton GHB614",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "SYN000JG2": {
+   "id": "SYN-ØØØJG-2",
+   "organism": "",
+   "name": "SYN-ØØØJG-2 - Herbicide tolerant maize",
+   "traits": [
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "KM000H714": {
+   "id": "KM-ØØØH71-4",
+   "organism": "",
+   "name": "KM-ØØØH71-4 - Roundup Ready™ sugar beet",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "DAS210235": {
+   "id": "DAS-21Ø23-5",
+   "organism": "",
+   "name": "DAS-21Ø23-5 - Insect-resistant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)"
+   ],
+   "developer": ""
+  },
+  "DAS242365": {
+   "id": "DAS-24236-5",
+   "organism": "",
+   "name": "DAS-24236-5 - Insect-resistant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)"
+   ],
+   "developer": ""
+  },
+  "DAS814192": {
+   "id": "DAS-81419-2",
+   "organism": "",
+   "name": "DAS-81419-2 - Conkesta™ Soybean",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "SYN053071": {
+   "id": "SYN-Ø53Ø7-1",
+   "organism": "",
+   "name": "SYN-Ø53Ø7-1 - Agrisure® Duracade™ Maize",
+   "traits": [
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Western corn rootworm (Diabrotica virgifera)"
+   ],
+   "developer": ""
+  },
+  "MON889138": {
+   "id": "MON-88913-8",
+   "organism": "",
+   "name": "MON-88913-8 - Roundup Ready™ Flex™ cotton",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON877517": {
+   "id": "MON-87751-7",
+   "organism": "",
+   "name": "MON-87751-7 - Insect resistant soybean",
+   "traits": [
+    "Lepidoptera (butterflies and moths)"
+   ],
+   "developer": ""
+  },
+  "MON874031": {
+   "id": "MON-874Ø3-1",
+   "organism": "",
+   "name": "MON-874Ø3-1 - Corn modified for increased ear biomass",
+   "traits": [
+    "Yield"
+   ],
+   "developer": ""
+  },
+  "MON897881": {
+   "id": "MON-89788-1",
+   "organism": "",
+   "name": "MON-89788-1 - Roundup Ready2Yield™ soybean",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "ACSGM0053": {
+   "id": "ACS-GMØØ5-3",
+   "organism": "",
+   "name": "ACS-GMØØ5-3 - Herbicide-tolerant soybean",
+   "traits": [
+    "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "ACSGM0064": {
+   "id": "ACS-GMØØ6-4",
+   "organism": "",
+   "name": "ACS-GMØØ6-4 - Liberty Link™ soybean",
+   "traits": [
+    "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "SYN000H25": {
+   "id": "SYN-ØØØH2-5",
+   "organism": "",
+   "name": "SYN-ØØØH2-5 - Soy modified for tolerance to Mesotrione and Glufosinate",
+   "traits": [
+    "Glufosinate",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "MON877056": {
+   "id": "MON-877Ø5-6",
+   "organism": "",
+   "name": "MON-877Ø5-6 - Vistive Gold™ Soybean",
+   "traits": [
+    "Lipid and fatty acids",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
   "MON874119": {
    "id": "MON-87411-9",
    "organism": "",
@@ -9252,13 +7549,12 @@
    ],
    "developer": ""
   },
-  "MON877056": {
-   "id": "MON-877Ø5-6",
+  "ACSGH0013": {
+   "id": "ACS-GHØØ1-3",
    "organism": "",
-   "name": "MON-877Ø5-6 - Vistive Gold™ Soybean",
+   "name": "ACS-GHØØ1-3 - Liberty Link™ cotton",
    "traits": [
-    "Lipid and fatty acids",
-    "Glyphosate"
+    "Glufosinate"
    ],
    "developer": ""
   },
@@ -9268,38 +7564,6 @@
    "name": "SYN-E3272-5 - Enogen™ Maize",
    "traits": [
     "Biofuel production"
-   ],
-   "developer": ""
-  },
-  "MON877089": {
-   "id": "MON-877Ø8-9",
-   "organism": "",
-   "name": "MON-877Ø8-9 - Dicamba Tolerant Soybean",
-   "traits": [
-    "Resistance to herbicides"
-   ],
-   "developer": ""
-  },
-  "DP3560435": {
-   "id": "DP-356Ø43-5",
-   "organism": "",
-   "name": "DP-356Ø43-5 - Optimum™ GAT™ soybean",
-   "traits": [
-    "Glyphosate",
-    "Sulfonylurea"
-   ],
-   "developer": ""
-  },
-  "MON005316": {
-   "id": "MON-ØØ531-6",
-   "organism": "",
-   "name": "MON-ØØ531-6 - Bollgard™ cotton",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Resistance to antibiotics",
-    "Kanamycin",
-    "Neomycin"
    ],
    "developer": ""
   },
@@ -9333,15 +7597,22 @@
    ],
    "developer": ""
   },
-  "MON890343MON874119DAS591227": {
-   "id": "MON-89Ø34-3 × MON-87411-9 × DAS-59122-7",
+  "MON877089": {
+   "id": "MON-877Ø8-9",
    "organism": "",
-   "name": "MON-89Ø34-3 × MON-87411-9 × DAS-59122-7 - Herbicide-tolerant, insect-resistant maize",
+   "name": "MON-877Ø8-9 - Dicamba Tolerant Soybean",
    "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
+    "Resistance to herbicides"
+   ],
+   "developer": ""
+  },
+  "DP3560435": {
+   "id": "DP-356Ø43-5",
+   "organism": "",
+   "name": "DP-356Ø43-5 - Optimum™ GAT™ soybean",
+   "traits": [
+    "Glyphosate",
+    "Sulfonylurea"
    ],
    "developer": ""
   },
@@ -9353,6 +7624,19 @@
     "Coleoptera (beetles)",
     "Lepidoptera (butterflies and moths)",
     "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "MON005316": {
+   "id": "MON-ØØ531-6",
+   "organism": "",
+   "name": "MON-ØØ531-6 - Bollgard™ cotton",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Resistance to antibiotics",
+    "Kanamycin",
+    "Neomycin"
    ],
    "developer": ""
   },
@@ -9408,128 +7692,266 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD3010841": {
-   "id": "bch-lmo-scbd-301084-1",
+  "MON890343MON874119DAS591227": {
+   "id": "MON-89Ø34-3 × MON-87411-9 × DAS-59122-7",
    "organism": "",
-   "name": "Newxxitek HVT + ND vaccine",
+   "name": "MON-89Ø34-3 × MON-87411-9 × DAS-59122-7 - Herbicide-tolerant, insect-resistant maize",
    "traits": [
-    "Production of medical or pharmaceutical compounds (human or animal)",
-    "Vaccines"
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD3010871": {
-   "id": "bch-lmo-scbd-301087-1",
+  "ACSBN0047ACSBN0025": {
+   "id": "ACS-BNØØ4-7 × ACS-BNØØ2-5",
    "organism": "",
-   "name": "AviPro® Megan® Vac 1 vaccine",
+   "name": "ACS-BNØØ4-7 × ACS-BNØØ2-5 - InVigor™ canola",
    "traits": [
-    "Production of medical or pharmaceutical compounds (human or animal)",
-    "Vaccines"
-   ],
-   "developer": ""
-  },
-  "ESFDAR583": {
-   "id": "ESF-DAR58-3",
-   "organism": "",
-   "name": "ESF-DAR58-3 - Blight-tolerant Darling 58 American Chestnut",
-   "traits": [
-    "Fungi",
+    "Glufosinate",
     "Kanamycin",
-    "Selectable marker genes and reporter genes"
+    "Male sterility",
+    "Reproduction"
    ],
    "developer": ""
   },
-  "ESFDAR548": {
-   "id": "ESF-DAR54-8",
+  "DP0610617": {
+   "id": "DP-Ø61Ø61-7",
    "organism": "",
-   "name": "ESF-DAR54-8 - Blight-tolerant Darling 54 American Chestnut",
+   "name": "DP-Ø61Ø61-7 - Glyphosate tolerant canola",
    "traits": [
-    "Fungi",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "ACSBN0058ACSBN0036MON000737": {
+   "id": "ACS-BNØØ5-8 × ACS-BNØØ3-6 × MON-ØØØ73-7",
+   "organism": "",
+   "name": "ACS-BNØØ5-8 × ACS-BNØØ3-6 × MON-ØØØ73-7 - Male Sterile/ Fertility Restored Herbicide Tolerant Canola",
+   "traits": [
+    "Glufosinate",
+    "Glyphosate",
+    "Reproduction",
+    "Male sterility"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD148216": {
+   "id": "bch-lmo-scbd-14821-6",
+   "organism": "",
+   "name": "Hybrid glyphosate herbicide tolerant Canola",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "ACSBN0058ACSBN0036": {
+   "id": "ACS-BNØØ5-8 × ACS-BNØØ3-6",
+   "organism": "",
+   "name": "ACS-BNØØ5-8 × ACS-BNØØ3-6 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Male sterility",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "ACSBN0047": {
+   "id": "ACS-BNØØ4-7",
+   "organism": "",
+   "name": "ACS-BNØØ4-7 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
     "Kanamycin",
-    "Selectable marker genes and reporter genes"
+    "Male sterility"
    ],
    "developer": ""
   },
-  "MON943138": {
-   "id": "MON-94313-8",
+  "ACSBN0047ACSBN0014": {
+   "id": "ACS-BNØØ4-7 × ACS-BNØØ1-4",
    "organism": "",
-   "name": "MON-94313-8 - Herbicide tolerant soybean",
+   "name": "ACS-BNØØ4-7 × ACS-BNØØ1-4 - InVigor™ canola",
    "traits": [
-    "Resistance to herbicides",
+    "Glufosinate",
+    "Kanamycin",
+    "Male sterility",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "BCSBN0127": {
+   "id": "BCS-BNØ12-7",
+   "organism": "",
+   "name": "BCS-BNØ12-7 - Male Sterile/ Fertility Restored Herbicide Tolerant Canola",
+   "traits": [
+    "Glufosinate",
+    "Male sterility"
+   ],
+   "developer": ""
+  },
+  "ACSBN0047ACSBN0036": {
+   "id": "ACS-BNØØ4-7 × ACS-BNØØ3-6",
+   "organism": "",
+   "name": "ACS-BNØØ4-7 × ACS-BNØØ3-6 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Kanamycin",
+    "Male sterility",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1121281": {
+   "id": "bch-lmo-scbd-112128-1",
+   "organism": "",
+   "name": "Male Sterile/ Fertility Restored Herbicide Tolerant Canola",
+   "traits": [
+    "Glufosinate",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "CGN894652": {
+   "id": "CGN-89465-2",
+   "organism": "",
+   "name": "CGN-89465-2 - High oleic acid canola",
+   "traits": [
+    "Omega-3 fatty acids (e.g. DHA)",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "CGN891118": {
+   "id": "CGN-89111-8",
+   "organism": "",
+   "name": "CGN-89111-8 - High oleic acid canola",
+   "traits": [
+    "Omega-3 fatty acids (e.g. DHA)",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "ACSBN0025": {
+   "id": "ACS-BNØØ2-5",
+   "organism": "",
+   "name": "ACS-BNØØ2-5 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Kanamycin",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "ACSBN0058": {
+   "id": "ACS-BNØØ5-8",
+   "organism": "",
+   "name": "ACS-BNØØ5-8 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Kanamycin",
+    "Male sterility"
+   ],
+   "developer": ""
+  },
+  "ACSBN0036": {
+   "id": "ACS-BNØØ3-6",
+   "organism": "",
+   "name": "ACS-BNØØ3-6 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1010744": {
+   "id": "bch-lmo-scbd-101074-4",
+   "organism": "",
+   "name": "Canola modified for glufosinate tolerance",
+   "traits": [
     "Glufosinate"
    ],
    "developer": ""
   },
-  "MON874604": {
-   "id": "MON-8746Ø-4",
+  "ACSBN0071": {
+   "id": "ACS-BNØØ7-1",
    "organism": "",
-   "name": "MON-8746Ø-4 - Droughtgard™ Maize",
+   "name": "ACS-BNØØ7-1 - Liberty-Link™ Innovator Canola",
    "traits": [
-    "Kanamycin",
-    "Neomycin",
-    "Cold / Heat",
-    "Drought"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD403176": {
-   "id": "bch-lmo-scbd-40317-6",
-   "organism": "",
-   "name": "Non flowering apple tree, modified for resistance to fungi",
-   "traits": [
-    "Fungi",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "OKANB0029": {
-   "id": "OKA-NBØØ2-9",
-   "organism": "",
-   "name": "OKA-NBØØ2-9 - Arctic™ \"Granny Smith\" Apple",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1039382": {
-   "id": "bch-lmo-scbd-103938-2",
-   "organism": "",
-   "name": "Cisgenic apple trees with scab resistance",
-   "traits": [
-    "Fungi"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1106091": {
-   "id": "bch-lmo-scbd-110609-1",
-   "organism": "",
-   "name": "Cisgenic apples modified for elevated anthocyanin levels",
-   "traits": [
-    "Flavonoids (e.g. anthocyanin)"
-   ],
-   "developer": ""
-  },
-  "OKANB0018": {
-   "id": "OKA-NBØØ1-8",
-   "organism": "",
-   "name": "OKA-NBØØ1-8 - Arctic™ \"Golden Delicious\" Apple",
-   "traits": [
-    "Pigmentation / Coloration",
-    "Kanamycin",
-    "Neomycin"
-   ],
-   "developer": ""
-  },
-  "OKANB0031": {
-   "id": "OKA-NBØØ3-1",
-   "organism": "",
-   "name": "OKA-NBØØ3-1 - Arctic™ Fuji Apple",
-   "traits": [
-    "Pigmentation / Coloration",
+    "Glufosinate",
     "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1013854": {
+   "id": "bch-lmo-scbd-101385-4",
+   "organism": "",
+   "name": "Brassica napus modified for altered fatty acid metabolism",
+   "traits": [
+    "Lipid and fatty acids",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1102682": {
+   "id": "bch-lmo-scbd-110268-2",
+   "organism": "",
+   "name": "Herbicide tolerant SU canola",
+   "traits": [
+    "Imidazolinone",
+    "Sulfonylurea"
+   ],
+   "developer": ""
+  },
+  "MON000737": {
+   "id": "MON-ØØØ73-7",
+   "organism": "",
+   "name": "MON-ØØØ73-7 - Roundup Ready™ canola",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "ACSBN0093": {
+   "id": "ACS-BNØØ9-3",
+   "organism": "",
+   "name": "ACS-BNØØ9-3 - Liberator™ canola",
+   "traits": [
+    "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "ACSBN0014": {
+   "id": "ACS-BNØØ1-4",
+   "organism": "",
+   "name": "ACS-BNØØ1-4 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Kanamycin",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "ACSBN0058MON000737": {
+   "id": "ACS-BNØØ5-8 × MON-ØØØ73-7",
+   "organism": "",
+   "name": "ACS-BNØØ5-8 × MON-ØØØ73-7 - Male-sterile, Herbicide-tolerant canola",
+   "traits": [
+    "Glufosinate",
+    "Glyphosate",
+    "Kanamycin",
+    "Male sterility"
+   ],
+   "developer": ""
+  },
+  "MON883029ACSBN0058ACSBN0036": {
+   "id": "MON-883Ø2-9 × ACS-BNØØ5-8 × ACS-BNØØ3-6",
+   "organism": "",
+   "name": "MON-883Ø2-9 × ACS-BNØØ5-8 × ACS-BNØØ3-6 - Male sterile, herbicide tolerant canola",
+   "traits": [
+    "Glufosinate",
+    "Glyphosate",
+    "Male sterility"
    ],
    "developer": ""
   },
@@ -9557,18 +7979,6 @@
    ],
    "developer": ""
   },
-  "MON883029ACSBN0036": {
-   "id": "MON-883Ø2-9 × ACS-BNØØ3-6",
-   "organism": "",
-   "name": "MON-883Ø2-9 × ACS-BNØØ3-6 - Herbicide Tolerant Canola",
-   "traits": [
-    "Glufosinate",
-    "Glyphosate",
-    "Changes in physiology and/or production",
-    "Other"
-   ],
-   "developer": ""
-  },
   "ACSBN0104": {
    "id": "ACS-BNØ1Ø-4",
    "organism": "",
@@ -9587,54 +7997,54 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1109221": {
-   "id": "bch-lmo-scbd-110922-1",
+  "MON892492": {
+   "id": "MON-89249-2",
    "organism": "",
-   "name": "Oilseed rape modified for increased oleic acid content in the seeds",
+   "name": "MON-89249-2 - Roundup Ready™ canola",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "NSB500274": {
+   "id": "NS-B5ØØ27-4",
+   "organism": "",
+   "name": "NS-B5ØØ27-4 - DHA canola",
+   "traits": [
+    "Lipid and fatty acids",
+    "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1109201": {
+   "id": "bch-lmo-scbd-110920-1",
+   "organism": "",
+   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
    "traits": [
     "Lipid and fatty acids",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1102631": {
-   "id": "bch-lmo-scbd-110263-1",
+  "BCHLMOSCBD1109171": {
+   "id": "bch-lmo-scbd-110917-1",
    "organism": "",
-   "name": "Herbicide tolerant canola",
+   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
    "traits": [
-    "Imidazolinone"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD153794": {
-   "id": "bch-lmo-scbd-15379-4",
-   "organism": "",
-   "name": "Canola MPS961 Phytaseed™ (phytase-producing )",
-   "traits": [
-    "Changes in quality and/or metabolite content",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD153803": {
-   "id": "bch-lmo-scbd-15380-3",
+  "BPSBFLFK2": {
+   "id": "BPS-BFLFK-2",
    "organism": "",
-   "name": "Canola MPS965 Phytaseed™ (phytase-producing)",
+   "name": "BPS-BFLFK-2 - EPA+DHA canola",
    "traits": [
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD153823": {
-   "id": "bch-lmo-scbd-15382-3",
-   "organism": "",
-   "name": "Canola MPS964 Phytaseed™ (phytase-producing)",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Other"
+    "Lipid and fatty acids",
+    "Imidazolinone",
+    "Sulfonylurea",
+    "Omega-3 fatty acids (e.g. DHA)",
+    "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
@@ -9653,235 +8063,8 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1015276": {
-   "id": "bch-lmo-scbd-101527-6",
-   "organism": "",
-   "name": "Brassica napus modified for reduced sinapine content (pLH7000-SGT/SCT)",
-   "traits": [
-    "Protein and amino acids",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1015267": {
-   "id": "bch-lmo-scbd-101526-7",
-   "organism": "",
-   "name": "Brassica napus modified for reduced sinapine content (pLH-BnSGT-GUS)",
-   "traits": [
-    "Protein and amino acids",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCSBN0127ACSBN0036": {
-   "id": "BCS-BNØ12-7 × ACS-BNØØ3-6",
-   "organism": "",
-   "name": "BCS-BNØ12-7 × ACS-BNØØ3-6 - Fertility restored, Glufinosate tolerant canola",
-   "traits": [
-    "Other",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Changes in physiology and/or production",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "MON941002": {
-   "id": "MON-941ØØ-2",
-   "organism": "",
-   "name": "MON-941ØØ-2 - Dicamba-tolerant canola",
-   "traits": [
-    "Resistance to herbicides"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD153933": {
-   "id": "bch-lmo-scbd-15393-3",
-   "organism": "",
-   "name": "Canola MPS963 Phytaseed™ (phytase-producing)",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1109402": {
-   "id": "bch-lmo-scbd-110940-2",
-   "organism": "",
-   "name": "Oilseed rape modified for increased myristic acid content in the seeds",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1015254": {
-   "id": "bch-lmo-scbd-101525-4",
-   "organism": "",
-   "name": "Brassica napus modified for the synthesis of resveratrol",
-   "traits": [
-    "Fungi",
-    "Antioxidants",
-    "Flavonoids (e.g. anthocyanin)",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "DP0734964ACSBN0036": {
-   "id": "DP-Ø73496-4 × ACS-BNØØ3-6",
-   "organism": "",
-   "name": "DP-Ø73496-4 × ACS-BNØØ3-6 - Fertility Restored Herbicide Tolerant Canola",
-   "traits": [
-    "Glufosinate",
-    "Glyphosate",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1109211": {
-   "id": "bch-lmo-scbd-110921-1",
-   "organism": "",
-   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "DP0734964": {
-   "id": "DP-Ø73496-4",
-   "organism": "",
-   "name": "DP-Ø73496-4 - Optimum® Gly Canola",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1082682": {
-   "id": "bch-lmo-scbd-108268-2",
-   "organism": "",
-   "name": "Canola modified for the expression of chicken interferon alpha",
-   "traits": [
-    "Vaccines",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1109181": {
-   "id": "bch-lmo-scbd-110918-1",
-   "organism": "",
-   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
   "BCHLMOSCBD1109141": {
    "id": "bch-lmo-scbd-110914-1",
-   "organism": "",
-   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD153813": {
-   "id": "bch-lmo-scbd-15381-3",
-   "organism": "",
-   "name": "Canola MPS962 Phytaseed™ (phytase-producing )",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Kanamycin",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1109191": {
-   "id": "bch-lmo-scbd-110919-1",
-   "organism": "",
-   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "MON883029": {
-   "id": "MON-883Ø2-9",
-   "organism": "",
-   "name": "MON-883Ø2-9 - TruFlex Roundup Ready™ Canola",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1109391": {
-   "id": "bch-lmo-scbd-110939-1",
-   "organism": "",
-   "name": "Brassica napus modified for altered fatty acid metabolism",
-   "traits": [
-    "Lipid and fatty acids",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1062602": {
-   "id": "bch-lmo-scbd-106260-2",
-   "organism": "",
-   "name": "Canola modified for herbicide tolerance",
-   "traits": [
-    "Glyphosate",
-    "Kanamycin"
-   ],
-   "developer": ""
-  },
-  "ACSBN0115": {
-   "id": "ACS-BNØ11-5",
-   "organism": "",
-   "name": "ACS-BNØ11-5 - Navigator™ canola",
-   "traits": [
-    "Bromoxynil"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1080481": {
-   "id": "bch-lmo-scbd-108048-1",
-   "organism": "",
-   "name": "Canola modified for herbicide tolerance",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BPSBFLFK2": {
-   "id": "BPS-BFLFK-2",
-   "organism": "",
-   "name": "BPS-BFLFK-2 - EPA+DHA canola",
-   "traits": [
-    "Lipid and fatty acids",
-    "Imidazolinone",
-    "Sulfonylurea",
-    "Omega-3 fatty acids (e.g. DHA)",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "NSB500274": {
-   "id": "NS-B5ØØ27-4",
-   "organism": "",
-   "name": "NS-B5ØØ27-4 - DHA canola",
-   "traits": [
-    "Lipid and fatty acids",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1109201": {
-   "id": "bch-lmo-scbd-110920-1",
    "organism": "",
    "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
    "traits": [
@@ -9920,12 +8103,22 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1109171": {
-   "id": "bch-lmo-scbd-110917-1",
+  "BCHLMOSCBD1109191": {
+   "id": "bch-lmo-scbd-110919-1",
    "organism": "",
    "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
    "traits": [
+    "Lipid and fatty acids",
     "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "MON883029": {
+   "id": "MON-883Ø2-9",
+   "organism": "",
+   "name": "MON-883Ø2-9 - TruFlex Roundup Ready™ Canola",
+   "traits": [
+    "Glyphosate"
    ],
    "developer": ""
   },
@@ -9939,167 +8132,94 @@
    ],
    "developer": ""
   },
-  "GTS899999": {
-   "id": "GTS8999-99",
+  "BCHLMOSCBD1080481": {
+   "id": "bch-lmo-scbd-108048-1",
    "organism": "",
-   "name": "GTS8999-99",
+   "name": "Canola modified for herbicide tolerance",
    "traits": [
-    "Resistance to diseases and pests",
-    "Changes in physiology and/or production",
-    "Growth rate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1082682": {
+   "id": "bch-lmo-scbd-108268-2",
+   "organism": "",
+   "name": "Canola modified for the expression of chicken interferon alpha",
+   "traits": [
+    "Vaccines",
     "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
-  "BCHTRGLMOSCBD2701531": {
-   "id": "bchtrg-lmo-scbd-270153-1",
+  "BCHLMOSCBD1109181": {
+   "id": "bch-lmo-scbd-110918-1",
    "organism": "",
-   "name": "MOH134-25",
+   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
    "traits": [
-    "Resistance to diseases and pests"
+    "Lipid and fatty acids",
+    "Kanamycin"
    ],
    "developer": ""
   },
-  "BCHTRGLMOSCBD2594771": {
-   "id": "bchtrg-lmo-scbd-259477-1",
+  "BCSBN0127ACSBN0036": {
+   "id": "BCS-BNØ12-7 × ACS-BNØØ3-6",
    "organism": "",
-   "name": "Cotton",
+   "name": "BCS-BNØ12-7 × ACS-BNØØ3-6 - Fertility restored, Glufinosate tolerant canola",
    "traits": [
-    "Resistance to diseases and pests",
+    "Other",
+    "Resistance to herbicides",
+    "Glufosinate",
     "Changes in physiology and/or production",
-    "Growth rate"
+    "Male sterility"
    ],
    "developer": ""
   },
-  "DP0610617": {
-   "id": "DP-Ø61Ø61-7",
+  "BCHLMOSCBD1109402": {
+   "id": "bch-lmo-scbd-110940-2",
    "organism": "",
-   "name": "DP-Ø61Ø61-7 - Glyphosate tolerant canola",
+   "name": "Oilseed rape modified for increased myristic acid content in the seeds",
    "traits": [
-    "Glyphosate"
+    "Lipid and fatty acids",
+    "Kanamycin"
    ],
    "developer": ""
   },
-  "ACSBN0058ACSBN0036": {
-   "id": "ACS-BNØØ5-8 × ACS-BNØØ3-6",
+  "BCHLMOSCBD1015254": {
+   "id": "bch-lmo-scbd-101525-4",
    "organism": "",
-   "name": "ACS-BNØØ5-8 × ACS-BNØØ3-6 - InVigor™ canola",
+   "name": "Brassica napus modified for the synthesis of resveratrol",
    "traits": [
-    "Glufosinate",
-    "Male sterility",
-    "Reproduction"
+    "Fungi",
+    "Antioxidants",
+    "Flavonoids (e.g. anthocyanin)",
+    "Kanamycin"
    ],
    "developer": ""
   },
-  "ACSBN0047ACSBN0036": {
-   "id": "ACS-BNØØ4-7 × ACS-BNØØ3-6",
+  "DP0734964ACSBN0036": {
+   "id": "DP-Ø73496-4 × ACS-BNØØ3-6",
    "organism": "",
-   "name": "ACS-BNØØ4-7 × ACS-BNØØ3-6 - InVigor™ canola",
-   "traits": [
-    "Glufosinate",
-    "Kanamycin",
-    "Male sterility",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "ACSBN0058ACSBN0036MON000737": {
-   "id": "ACS-BNØØ5-8 × ACS-BNØØ3-6 × MON-ØØØ73-7",
-   "organism": "",
-   "name": "ACS-BNØØ5-8 × ACS-BNØØ3-6 × MON-ØØØ73-7 - Male Sterile/ Fertility Restored Herbicide Tolerant Canola",
+   "name": "DP-Ø73496-4 × ACS-BNØØ3-6 - Fertility Restored Herbicide Tolerant Canola",
    "traits": [
     "Glufosinate",
     "Glyphosate",
-    "Reproduction",
-    "Male sterility"
+    "Reproduction"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD148216": {
-   "id": "bch-lmo-scbd-14821-6",
+  "BCHLMOSCBD153813": {
+   "id": "bch-lmo-scbd-15381-3",
    "organism": "",
-   "name": "Hybrid glyphosate herbicide tolerant Canola",
+   "name": "Canola MPS962 Phytaseed™ (phytase-producing )",
    "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "ACSBN0047ACSBN0025": {
-   "id": "ACS-BNØØ4-7 × ACS-BNØØ2-5",
-   "organism": "",
-   "name": "ACS-BNØØ4-7 × ACS-BNØØ2-5 - InVigor™ canola",
-   "traits": [
-    "Glufosinate",
+    "Changes in quality and/or metabolite content",
     "Kanamycin",
-    "Male sterility",
-    "Reproduction"
+    "Other"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1121281": {
-   "id": "bch-lmo-scbd-112128-1",
-   "organism": "",
-   "name": "Male Sterile/ Fertility Restored Herbicide Tolerant Canola",
-   "traits": [
-    "Glufosinate",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "ACSBN0047ACSBN0014": {
-   "id": "ACS-BNØØ4-7 × ACS-BNØØ1-4",
-   "organism": "",
-   "name": "ACS-BNØØ4-7 × ACS-BNØØ1-4 - InVigor™ canola",
-   "traits": [
-    "Glufosinate",
-    "Kanamycin",
-    "Male sterility",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "BCSBN0127": {
-   "id": "BCS-BNØ12-7",
-   "organism": "",
-   "name": "BCS-BNØ12-7 - Male Sterile/ Fertility Restored Herbicide Tolerant Canola",
-   "traits": [
-    "Glufosinate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "ACSBN0047": {
-   "id": "ACS-BNØØ4-7",
-   "organism": "",
-   "name": "ACS-BNØØ4-7 - InVigor™ canola",
-   "traits": [
-    "Glufosinate",
-    "Kanamycin",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "ACSBN0036": {
-   "id": "ACS-BNØØ3-6",
-   "organism": "",
-   "name": "ACS-BNØØ3-6 - InVigor™ canola",
-   "traits": [
-    "Glufosinate",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1010744": {
-   "id": "bch-lmo-scbd-101074-4",
-   "organism": "",
-   "name": "Canola modified for glufosinate tolerance",
-   "traits": [
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD1013854": {
-   "id": "bch-lmo-scbd-101385-4",
+  "BCHLMOSCBD1109391": {
+   "id": "bch-lmo-scbd-110939-1",
    "organism": "",
    "name": "Brassica napus modified for altered fatty acid metabolism",
    "traits": [
@@ -10108,126 +8228,145 @@
    ],
    "developer": ""
   },
-  "MON000737": {
-   "id": "MON-ØØØ73-7",
+  "DP0734964": {
+   "id": "DP-Ø73496-4",
    "organism": "",
-   "name": "MON-ØØØ73-7 - Roundup Ready™ canola",
+   "name": "DP-Ø73496-4 - Optimum® Gly Canola",
    "traits": [
     "Glyphosate"
    ],
    "developer": ""
   },
-  "ACSBN0058": {
-   "id": "ACS-BNØØ5-8",
+  "BCHLMOSCBD1062602": {
+   "id": "bch-lmo-scbd-106260-2",
    "organism": "",
-   "name": "ACS-BNØØ5-8 - InVigor™ canola",
+   "name": "Canola modified for herbicide tolerance",
    "traits": [
-    "Glufosinate",
-    "Kanamycin",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "CGN894652": {
-   "id": "CGN-89465-2",
-   "organism": "",
-   "name": "CGN-89465-2 - High oleic acid canola",
-   "traits": [
-    "Omega-3 fatty acids (e.g. DHA)",
+    "Glyphosate",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "CGN891118": {
-   "id": "CGN-89111-8",
+  "ACSBN0115": {
+   "id": "ACS-BNØ11-5",
    "organism": "",
-   "name": "CGN-89111-8 - High oleic acid canola",
+   "name": "ACS-BNØ11-5 - Navigator™ canola",
    "traits": [
-    "Omega-3 fatty acids (e.g. DHA)",
+    "Bromoxynil"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1015276": {
+   "id": "bch-lmo-scbd-101527-6",
+   "organism": "",
+   "name": "Brassica napus modified for reduced sinapine content (pLH7000-SGT/SCT)",
+   "traits": [
+    "Protein and amino acids",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1015267": {
+   "id": "bch-lmo-scbd-101526-7",
+   "organism": "",
+   "name": "Brassica napus modified for reduced sinapine content (pLH-BnSGT-GUS)",
+   "traits": [
+    "Protein and amino acids",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD1109211": {
+   "id": "bch-lmo-scbd-110921-1",
+   "organism": "",
+   "name": "Oilseed rape modified for an altered fatty acid metabolism in the seeds",
+   "traits": [
+    "Lipid and fatty acids",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "ACSBN0025": {
-   "id": "ACS-BNØØ2-5",
+  "BCHLMOSCBD153933": {
+   "id": "bch-lmo-scbd-15393-3",
    "organism": "",
-   "name": "ACS-BNØØ2-5 - InVigor™ canola",
+   "name": "Canola MPS963 Phytaseed™ (phytase-producing)",
    "traits": [
-    "Glufosinate",
-    "Kanamycin",
-    "Reproduction"
+    "Changes in quality and/or metabolite content",
+    "Other"
    ],
    "developer": ""
   },
-  "BCHLMOSCBD1102682": {
-   "id": "bch-lmo-scbd-110268-2",
+  "MON941002": {
+   "id": "MON-941ØØ-2",
    "organism": "",
-   "name": "Herbicide tolerant SU canola",
+   "name": "MON-941ØØ-2 - Dicamba-tolerant canola",
    "traits": [
-    "Imidazolinone",
-    "Sulfonylurea"
+    "Resistance to herbicides"
    ],
    "developer": ""
   },
-  "ACSBN0014": {
-   "id": "ACS-BNØØ1-4",
+  "BCHLMOSCBD1102631": {
+   "id": "bch-lmo-scbd-110263-1",
    "organism": "",
-   "name": "ACS-BNØØ1-4 - InVigor™ canola",
+   "name": "Herbicide tolerant canola",
    "traits": [
-    "Glufosinate",
-    "Kanamycin",
-    "Reproduction"
+    "Imidazolinone"
    ],
    "developer": ""
   },
-  "ACSBN0071": {
-   "id": "ACS-BNØØ7-1",
+  "BCHLMOSCBD1109221": {
+   "id": "bch-lmo-scbd-110922-1",
    "organism": "",
-   "name": "ACS-BNØØ7-1 - Liberty-Link™ Innovator Canola",
+   "name": "Oilseed rape modified for increased oleic acid content in the seeds",
    "traits": [
-    "Glufosinate",
+    "Lipid and fatty acids",
     "Kanamycin"
    ],
    "developer": ""
   },
-  "ACSBN0093": {
-   "id": "ACS-BNØØ9-3",
+  "MON883029ACSBN0036": {
+   "id": "MON-883Ø2-9 × ACS-BNØØ3-6",
    "organism": "",
-   "name": "ACS-BNØØ9-3 - Liberator™ canola",
-   "traits": [
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "ACSBN0058MON000737": {
-   "id": "ACS-BNØØ5-8 × MON-ØØØ73-7",
-   "organism": "",
-   "name": "ACS-BNØØ5-8 × MON-ØØØ73-7 - Male-sterile, Herbicide-tolerant canola",
+   "name": "MON-883Ø2-9 × ACS-BNØØ3-6 - Herbicide Tolerant Canola",
    "traits": [
     "Glufosinate",
     "Glyphosate",
+    "Changes in physiology and/or production",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD153794": {
+   "id": "bch-lmo-scbd-15379-4",
+   "organism": "",
+   "name": "Canola MPS961 Phytaseed™ (phytase-producing )",
+   "traits": [
+    "Changes in quality and/or metabolite content",
+    "Kanamycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD153803": {
+   "id": "bch-lmo-scbd-15380-3",
+   "organism": "",
+   "name": "Canola MPS965 Phytaseed™ (phytase-producing)",
+   "traits": [
+    "Changes in quality and/or metabolite content",
     "Kanamycin",
-    "Male sterility"
+    "Other"
    ],
    "developer": ""
   },
-  "MON883029ACSBN0058ACSBN0036": {
-   "id": "MON-883Ø2-9 × ACS-BNØØ5-8 × ACS-BNØØ3-6",
+  "BCHLMOSCBD153823": {
+   "id": "bch-lmo-scbd-15382-3",
    "organism": "",
-   "name": "MON-883Ø2-9 × ACS-BNØØ5-8 × ACS-BNØØ3-6 - Male sterile, herbicide tolerant canola",
+   "name": "Canola MPS964 Phytaseed™ (phytase-producing)",
    "traits": [
-    "Glufosinate",
-    "Glyphosate",
-    "Male sterility"
-   ],
-   "developer": ""
-  },
-  "MON892492": {
-   "id": "MON-89249-2",
-   "organism": "",
-   "name": "MON-89249-2 - Roundup Ready™ canola",
-   "traits": [
-    "Glyphosate"
+    "Changes in quality and/or metabolite content",
+    "Kanamycin",
+    "Other"
    ],
    "developer": ""
   },
@@ -10264,223 +8403,35 @@
    ],
    "developer": ""
   },
-  "SYNE32725SYNBT0111SYNIR1624MON000219": {
-   "id": "SYN-E3272-5 × SYN-BTØ11-1 × SYN-IR162-4 × MON-ØØØ21-9",
+  "GTS899999": {
+   "id": "GTS8999-99",
    "organism": "",
-   "name": "SYN-E3272-5 × SYN-BTØ11-1 × SYN-IR162-4 × MON-ØØØ21-9 - Insect-resistant, herbicide-tolerant, amylase-producing maize",
+   "name": "GTS8999-99",
    "traits": [
     "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate",
-    "Use in industrial applications",
-    "Biofuel production",
+    "Changes in physiology and/or production",
+    "Growth rate",
     "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
-  "SYNBT0111SYNIR1624DAS015071SYN053071": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
+  "BCHTRGLMOSCBD2701531": {
+   "id": "bchtrg-lmo-scbd-270153-1",
    "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "name": "MOH134-25",
    "traits": [
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes",
-    "Other"
+    "Resistance to diseases and pests"
    ],
    "developer": ""
   },
-  "SYNBT0111SYNIR1624SYNIR6045DAS015071": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1",
+  "BCHTRGLMOSCBD2594771": {
+   "id": "bchtrg-lmo-scbd-259477-1",
    "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 - Glufosinate tolerant, insect resistant maize",
-   "traits": [
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "MON890343DAS015071SYNIR1624MON006036": {
-   "id": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6",
-   "organism": "",
-   "name": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624SYNIR6045MON890343SYN053071MON000219": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Insect resistant, herbicide tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624SYNIR6045DAS015071SYN053071": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
-   "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
-   "traits": [
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624SYNIR6045SYN053071MON000219": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Glyphosate tolerant, insect resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624DAS015071SYN053071": {
-   "id": "SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
-   "organism": "",
-   "name": "SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "MON874604SYNIR1624": {
-   "id": "MON-8746Ø-4 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-8746Ø-4 × SYN-IR162-4 - Insect-resistant, drought-tolerant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Cold / Heat",
-    "Drought",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "DAS015071SYNIR1624MON006036": {
-   "id": "DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6",
-   "organism": "",
-   "name": "DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant corn",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624DAS015071": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 - Insect resistant, herbicide tolerant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624MON006036": {
-   "id": "SYN-IR162-4 × MON-ØØ6Ø3-6",
-   "organism": "",
-   "name": "SYN-IR162-4 × MON-ØØ6Ø3-6 - Insect resistant, herbicide tolerant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624DAS015071": {
-   "id": "SYN-IR162-4 × DAS-Ø15Ø7-1",
-   "organism": "",
-   "name": "SYN-IR162-4 × DAS-Ø15Ø7-1 - Insect resistant, herbicide tolerant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCSGH0047XBCSGH0058XBCSGH8114XSYNIR1027": {
-   "id": "BCS-GHØØ4-7 X BCS-GHØØ5-8 X BCS-GH811-4 X SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "BCS-GHØØ4-7 x BCS-GHØØ5-8 x BCS-GH811-4 x SYN-IR1Ø2-7 - Herbicide-tolerant and insect-resistant cotton",
+   "name": "Cotton",
    "traits": [
     "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate",
-    "Hygromycin"
-   ],
-   "developer": ""
-  },
-  "MON006036": {
-   "id": "MON-ØØ6Ø3-6",
-   "organism": "",
-   "name": "MON-ØØ6Ø3-6 - Roundup Ready™ maize",
-   "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "DAS402789": {
-   "id": "DAS-4Ø278-9",
-   "organism": "",
-   "name": "DAS-4Ø278-9 - Enlist™ Maize",
-   "traits": [
-    "Resistance to herbicides",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCSGH8114BCSGH0047BCSGH0058SYNIR1027MON887013": {
-   "id": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3",
-   "organism": "",
-   "name": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3 - Herbicide-tolerant, insect-resistant cotton",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate",
-    "Resistance to antibiotics",
-    "Hygromycin"
+    "Changes in physiology and/or production",
+    "Growth rate"
    ],
    "developer": ""
   },
@@ -10528,320 +8479,20 @@
    ],
    "developer": ""
   },
-  "SYNBT0111SYNIR1624SYNIR6045DAS015071SYN053071": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
+  "MON874277": {
+   "id": "MON-87427-7",
    "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "name": "MON-87427-7 - Maize modified for tissue selective glyphosate tolerance",
    "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624SYNIR6045DAS015071MON000219": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
-   "traits": [
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "MIR162MON89034GA21": {
-   "id": "MIR162 × MON89Ø34 × GA21",
-   "organism": "",
-   "name": "MIR162 × MON89034 × GA21 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
     "Glyphosate"
    ],
    "developer": ""
   },
-  "SYNIR1027MON159857": {
-   "id": "SYN-IR1Ø2-7 × MON-15985-7",
+  "SYNE32725SYNBT0111SYNIR1624SYNIR6045DAS015071SYN053071MON000219": {
+   "id": "SYN-E3272-5 × SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
    "organism": "",
-   "name": "SYN-IR1Ø2-7 × MON-15985-7 - Bollgard® III",
+   "name": "SYN-E3272-5 × SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide-tolerant, insect-resistant, amylase-producing maize",
    "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON874277MON890343SYNIR1624": {
-   "id": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4 - Herbicide tolerant, insect resistant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624SYNIR6045SYN053071MON000219": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, Insect resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "MON874277MON874604SYNIR1624": {
-   "id": "MON-87427-7 × MON-8746Ø-4 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-87427-7 × MON-8746Ø-4 × SYN-IR162-4 - Herbicide-tolerant, insect-resistant, drought-tolerant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Kanamycin",
-    "Cold / Heat",
-    "Drought",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624SYNIR6045DAS015071": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1",
-   "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 - Glufosinate tolerant, insect resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624SYNIR6045MON890343SYN053071": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1",
-   "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 - Insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624MON890343SYN053071": {
-   "id": "SYN-IR162-4 × MON-89Ø34-3 × SYN-Ø53Ø7-1",
-   "organism": "",
-   "name": "SYN-IR162-4 × MON-89Ø34-3 × SYN-Ø53Ø7-1 - Insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON874277MON874604MON890343SYNIR1624": {
-   "id": "MON-87427-7 × MON-8746Ø-4 × MON-89Ø34-3 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-87427-7 × MON-8746Ø-4 × MON-89Ø34-3 × SYN-IR162-4 - Insect-resistant, herbicide- and drought- tolerant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Kanamycin",
-    "Neomycin",
-    "Cold / Heat",
-    "Drought",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON008106SYNIR1624": {
-   "id": "MON-ØØ81Ø-6 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-ØØ81Ø-6 × SYN-IR162-4 - Herbicide tolerant, insect resistant corn",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624SYNIR6045MON890343": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3",
-   "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 - Insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "DP0331213": {
-   "id": "DP-Ø33121-3",
-   "organism": "",
-   "name": "DP-Ø33121-3 - Insect resistant, herbicide tolerant Maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624SYNIR6045DAS015071SYN053071MON000219": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Agrisure® Duracade™ 5222",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624DAS015071SYN053071MON000219": {
-   "id": "SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624": {
-   "id": "SYN-IR162-4",
-   "organism": "",
-   "name": "SYN-IR162-4 - Agrisure™ Viptera maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624MON890343SYN053071MON000219": {
-   "id": "SYN-IR162-4 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-IR162-4 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON890343DAS015071SYNIR1624": {
-   "id": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Other",
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "DAS015071MON008106SYNIR1624MON006036": {
-   "id": "DAS-Ø15Ø7-1 × MON-ØØ81Ø-6 × SYN-IR162-4 × MON-ØØ6Ø3-6",
-   "organism": "",
-   "name": "DAS-Ø15Ø7-1 × MON-ØØ81Ø-6 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant corn",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624DAS015071MON000219": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON-ØØØ21-9 - Agrisure™ Viptera 3220 Maize",
-   "traits": [
-    "European corn borer (Ostrinia nubilalis)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "DAS015071MON008106SYNIR1624": {
-   "id": "DAS-Ø15Ø7-1 × MON-ØØ81Ø-6 × SYN-IR162-4",
-   "organism": "",
-   "name": "DAS-Ø15Ø7-1 × MON-ØØ81Ø-6 × SYN-IR162-4 - Herbicide tolerant, insect resistant corn",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "SYNBT0111SYNIR1624SYNIR6045MON890343MON000219": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × MON-ØØØ21-9 - Herbicide-tolerant, insect-resistant maize",
-   "traits": [
-    "Other",
     "Resistance to diseases and pests",
     "Coleoptera (beetles)",
     "Colorado potato beetle (Leptinotarsa decemlineata)",
@@ -10854,16 +8505,16 @@
     "Resistance to herbicides",
     "Glufosinate",
     "Glyphosate",
+    "Changes in physiology and/or production",
     "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
-  "SYNIR1624SYNIR6045DAS015071SYN053071MON000219": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+  "MON874277SYNIR1624": {
+   "id": "MON-87427-7 × SYN-IR162-4",
    "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
+   "name": "MON-87427-7 × SYN-IR162-4 - Herbicide tolerant, Insect resistant maize",
    "traits": [
-    "Coleoptera (beetles)",
     "Lepidoptera (butterflies and moths)",
     "Glufosinate",
     "Selectable marker genes and reporter genes",
@@ -10871,50 +8522,19 @@
    ],
    "developer": ""
   },
-  "SYNBT0111SYNIR1624DAS015071MON006036": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON-ØØ6Ø3-6",
+  "MON890343DAS015071SYNIR1624DAS402789": {
+   "id": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × DAS-4Ø278-9",
    "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON-ØØ6Ø3-6 - Insect-resistant and herbicide-tolerant Maize",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1624SYNIR6045MON890343MON000219": {
-   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × MON-ØØØ21-9",
-   "organism": "",
-   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × MON-ØØØ21-9 - Herbicide-tolerant, insect-resistant maize",
+   "name": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × DAS-4Ø278-9 - Herbicide-tolerant, insect-resistant maize",
    "traits": [
     "Other",
     "Resistance to diseases and pests",
-    "Coleoptera (beetles)",
-    "Colorado potato beetle (Leptinotarsa decemlineata)",
-    "Western corn rootworm (Diabrotica virgifera)",
-    "Northern corn rootworm (Diabrotica barberi)",
     "Lepidoptera (butterflies and moths)",
     "Cotton bollworm (Helicoverpa spp.)",
     "European corn borer (Ostrinia nubilalis)",
     "Fall armyworm (Spodoptera frugiperda)",
     "Resistance to herbicides",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "MON874277MON890343SYNIR1624MON874119": {
-   "id": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4 × MON-87411-9",
-   "organism": "",
-   "name": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4 × MON-87411-9 - Insect resistant herbicide tolerant maize",
-   "traits": [
-    "Coleoptera (beetles)",
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
+    "Glufosinate",
     "Selectable marker genes and reporter genes"
    ],
    "developer": ""
@@ -10957,18 +8577,6 @@
    "id": "SYN-IR162-4 × MON-89Ø34-3 × MON-ØØØ21-9",
    "organism": "",
    "name": "SYN-IR162-4 × MON-89Ø34-3 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "MON890343SYNIR1624MON006036": {
-   "id": "MON-89Ø34-3 × SYN-IR162-4 × MON-ØØ6Ø3-6",
-   "organism": "",
-   "name": "MON-89Ø34-3 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant maize",
    "traits": [
     "Lepidoptera (butterflies and moths)",
     "Glyphosate",
@@ -11028,6 +8636,100 @@
    "id": "SYN-IR162-4 × SYN-IR6Ø4-5",
    "organism": "",
    "name": "SYN-IR162-4 × SYN-IR6Ø4-5 - Insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON874277XMON953793XSYNIR1624XMON880173": {
+   "id": "MON-87427-7XMON-95379-3XSYN-IR162-4XMON-88Ø17-3",
+   "organism": "",
+   "name": "MON-87427-7xMON-95379-3xSYN-IR162-4xMON-88Ø17-3 - Insect-protected and herbicide-tolerant maize",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Coleoptera (beetles)",
+    "Colorado potato beetle (Leptinotarsa decemlineata)",
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON874277MON874604SYNIR1624MON006036": {
+   "id": "MON-87427-7 × MON-8746Ø-4 × SYN-IR162-4 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "MON-87427-7 × MON-8746Ø-4 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide-tolerant, Insect-resistant, Drought-tolerant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Kanamycin",
+    "Cold / Heat",
+    "Drought",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYN053071MON000219": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYNIR6045MON000219": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-ØØØ21-9 - Agrisure Viptera® 4 Maize",
+   "traits": [
+    "Western corn rootworm (Diabrotica virgifera)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON874277SYNIR1624MON006036": {
+   "id": "MON-87427-7 × SYN-IR162-4 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "MON-87427-7 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Glyphosate tolerant, Lepidoptera resistant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624MON000219": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × MON-ØØØ21-9 - Agrisure® Viptera™ 3110 Maize",
+   "traits": [
+    "European corn borer (Ostrinia nubilalis)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624SYN053071": {
+   "id": "SYN-IR162-4 × SYN-Ø53Ø7-1",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-Ø53Ø7-1 - Insect resistant maize",
    "traits": [
     "Coleoptera (beetles)",
     "Lepidoptera (butterflies and moths)",
@@ -11111,6 +8813,33 @@
    ],
    "developer": ""
   },
+  "SYNIR1624SYNIR6045DAS015071SYN053071MON000219": {
+   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON874604SYNIR1624MON006036": {
+   "id": "MON-8746Ø-4 × SYN-IR162-4 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "MON-8746Ø-4 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide-tolerant, insect-resistant, drought-tolerant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Kanamycin",
+    "Cold / Heat",
+    "Drought",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
   "SYNBT0111SYNIR1624SYNIR6045SYN053071": {
    "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1",
    "organism": "",
@@ -11138,6 +8867,102 @@
    ],
    "developer": ""
   },
+  "SYNBT0111SYNIR1624": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 - Insect Resistant Maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYN000983DP0041143MON006036": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-ØØØ98-3 × DP-ØØ4114-3 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-ØØØ98-3 × DP-ØØ4114-3 × MON-ØØ6Ø3-6 - Insect-resistant and herbicide-tolerant maize",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON874277MON890343MON008106SYNIR1624MON874119MON874198": {
+   "id": "MON-87427-7 × MON-89Ø34-3 × MON-ØØ81Ø-6 × SYN-IR162-4 × MON-87411-9 × MON-87419-8",
+   "organism": "",
+   "name": "MON-87427-7 × MON-89Ø34-3 × MON-ØØ81Ø-6 × SYN-IR162-4 × MON-87411-9 × MON-87419-8 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "MON890343SYNIR1624MON874119": {
+   "id": "MON-89Ø34-3 × SYN-IR162-4 × MON-87411-9",
+   "organism": "",
+   "name": "MON-89Ø34-3 × SYN-IR162-4 × MON-87411-9 - Herbicide-tolerant, insect-protected maize",
+   "traits": [
+    "Colorado potato beetle (Leptinotarsa decemlineata)",
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624MON874119": {
+   "id": "SYN-IR162-4 × MON-87411-9",
+   "organism": "",
+   "name": "SYN-IR162-4 × MON-87411-9 - Herbicide-tolerant, insect-protected maize",
+   "traits": [
+    "Colorado potato beetle (Leptinotarsa decemlineata)",
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "MON874604MON890343SYNIR1624": {
+   "id": "MON-8746Ø-4 × MON-89Ø34-3 × SYN-IR162-4",
+   "organism": "",
+   "name": "MON-8746Ø-4 × MON-89Ø34-3 × SYN-IR162-4 - Drought-tolerant, insect-resistant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Kanamycin",
+    "Neomycin",
+    "Cold / Heat",
+    "Drought",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "MON874604SYNIR1624": {
+   "id": "MON-8746Ø-4 × SYN-IR162-4",
+   "organism": "",
+   "name": "MON-8746Ø-4 × SYN-IR162-4 - Insect-resistant, drought-tolerant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Cold / Heat",
+    "Drought",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
   "SYNIR1624DAS015071MON000219": {
    "id": "SYN-IR162-4 × DAS-Ø15Ø7-1 × MON-ØØØ21-9",
    "organism": "",
@@ -11151,14 +8976,199 @@
    ],
    "developer": ""
   },
-  "SYNBT0111SYNIR1624": {
-   "id": "SYN-BTØ11-1 × SYN-IR162-4",
+  "DAS015071SYNIR1624MON006036": {
+   "id": "DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6",
    "organism": "",
-   "name": "SYN-BTØ11-1 × SYN-IR162-4 - Insect Resistant Maize",
+   "name": "DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant corn",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624DAS015071": {
+   "id": "SYN-IR162-4 × DAS-Ø15Ø7-1",
+   "organism": "",
+   "name": "SYN-IR162-4 × DAS-Ø15Ø7-1 - Insect resistant, herbicide tolerant maize",
    "traits": [
     "Lepidoptera (butterflies and moths)",
     "Glufosinate",
     "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYNIR6045DAS015071": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "traits": [
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate"
+   ],
+   "developer": ""
+  },
+  "MON890343DAS015071SYNIR1624MON006036": {
+   "id": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "SYNE32725SYNBT0111SYNIR1624MON000219": {
+   "id": "SYN-E3272-5 × SYN-BTØ11-1 × SYN-IR162-4 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-E3272-5 × SYN-BTØ11-1 × SYN-IR162-4 × MON-ØØØ21-9 - Insect-resistant, herbicide-tolerant, amylase-producing maize",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate",
+    "Use in industrial applications",
+    "Biofuel production",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYNIR6045MON890343SYN053071MON000219": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Insect resistant, herbicide tolerant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624SYNIR6045DAS015071SYN053071": {
+   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "traits": [
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624SYNIR6045SYN053071MON000219": {
+   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Glyphosate tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "MON874277MON890343SYNIR1624MON874119": {
+   "id": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4 × MON-87411-9",
+   "organism": "",
+   "name": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4 × MON-87411-9 - Insect resistant herbicide tolerant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON890343SYNIR1624MON006036": {
+   "id": "MON-89Ø34-3 × SYN-IR162-4 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "MON-89Ø34-3 × SYN-IR162-4 × MON-ØØ6Ø3-6 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624DAS015071SYN053071": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "traits": [
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624DAS015071SYN053071": {
+   "id": "SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
+   "organism": "",
+   "name": "SYN-IR162-4 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624DAS015071": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 - Insect resistant, herbicide tolerant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624MON006036": {
+   "id": "SYN-IR162-4 × MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "SYN-IR162-4 × MON-ØØ6Ø3-6 - Insect resistant, herbicide tolerant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "BCSGH8114BCSGH0047BCSGH0058SYNIR1027MON887013": {
+   "id": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3",
+   "organism": "",
+   "name": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3 - Herbicide-tolerant, insect-resistant cotton",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate",
+    "Resistance to antibiotics",
+    "Hygromycin"
    ],
    "developer": ""
   },
@@ -11170,90 +9180,6 @@
     "Lepidoptera (butterflies and moths)",
     "European corn borer (Ostrinia nubilalis)",
     "Glufosinate"
-   ],
-   "developer": ""
-  },
-  "MSTFG0722": {
-   "id": "MST-FGØ72-2",
-   "organism": "",
-   "name": "MST-FGØ72-2 - Balance™ GT Soybean",
-   "traits": [
-    "Other",
-    "Resistance to herbicides",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCSGM1516XDAS444066": {
-   "id": "BCS-GM151-6 X DAS-444Ø6-6",
-   "organism": "",
-   "name": "BCS-GM151-6 x DAS-444Ø6-6 - Nematode-resistant and herbicide-tolerant soybean",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Nematodes",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "DP3054231DAS444066": {
-   "id": "DP-3Ø5423-1 × DAS-444Ø6-6",
-   "organism": "",
-   "name": "DP-3Ø5423-1 × DAS-444Ø6-6 - Herbicide-tolerant soybean with increased monounsaturated fatty acid",
-   "traits": [
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate",
-    "Sulfonylurea",
-    "Changes in quality and/or metabolite content",
-    "Lipid and fatty acids"
-   ],
-   "developer": ""
-  },
-  "DAS814192DAS444066": {
-   "id": "DAS-81419-2 × DAS-444Ø6-6",
-   "organism": "",
-   "name": "DAS-81419-2 × DAS-444Ø6-6 - Conkesta Enlist E3™ Soybean",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "DAS444066XMSTFG0722": {
-   "id": "DAS-444Ø6-6 X MST-FGØ72-2",
-   "organism": "",
-   "name": "DAS-444Ø6-6 x MST-FGØ72-2 - Balance GT, Enlist E3™ herbicide tolerant soybean",
-   "traits": [
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "DAS444066": {
-   "id": "DAS-444Ø6-6",
-   "organism": "",
-   "name": "DAS-444Ø6-6 - Enlist E3™ Soybean",
-   "traits": [
-    "Other",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "MSTFG0722ACSGM0064": {
-   "id": "MST-FGØ72-2 × ACS-GMØØ6-4",
-   "organism": "",
-   "name": "MST-FGØ72-2 × ACS-GMØØ6-4 - Soybean modified for herbicide tolerance",
-   "traits": [
-    "Glufosinate",
-    "Glyphosate",
-    "Other"
    ],
    "developer": ""
   },
@@ -11273,6 +9199,41 @@
    "traits": [
     "Resistance to herbicides",
     "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "BCSGH0047XBCSGH0058XBCSGH8114XSYNIR1027": {
+   "id": "BCS-GHØØ4-7 X BCS-GHØØ5-8 X BCS-GH811-4 X SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "BCS-GHØØ4-7 x BCS-GHØØ5-8 x BCS-GH811-4 x SYN-IR1Ø2-7 - Herbicide-tolerant and insect-resistant cotton",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate",
+    "Hygromycin"
+   ],
+   "developer": ""
+  },
+  "MON006036": {
+   "id": "MON-ØØ6Ø3-6",
+   "organism": "",
+   "name": "MON-ØØ6Ø3-6 - Roundup Ready™ maize",
+   "traits": [
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "DAS402789": {
+   "id": "DAS-4Ø278-9",
+   "organism": "",
+   "name": "DAS-4Ø278-9 - Enlist™ Maize",
+   "traits": [
+    "Resistance to herbicides",
+    "Other"
    ],
    "developer": ""
   },
@@ -11425,30 +9386,12 @@
    ],
    "developer": ""
   },
-  "MON874277": {
-   "id": "MON-87427-7",
+  "SYNBT0111SYNIR1624SYNIR6045DAS015071SYN053071": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1",
    "organism": "",
-   "name": "MON-87427-7 - Maize modified for tissue selective glyphosate tolerance",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × SYN-Ø53Ø7-1 - Glufosinate tolerant, insect resistant maize",
    "traits": [
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "DAS684164": {
-   "id": "DAS-68416-4",
-   "organism": "",
-   "name": "DAS-68416-4 - Enlist™ Soybeans",
-   "traits": [
-    "Glufosinate",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "MON874277SYNIR1624": {
-   "id": "MON-87427-7 × SYN-IR162-4",
-   "organism": "",
-   "name": "MON-87427-7 × SYN-IR162-4 - Herbicide tolerant, Insect resistant maize",
-   "traits": [
+    "Coleoptera (beetles)",
     "Lepidoptera (butterflies and moths)",
     "Glufosinate",
     "Selectable marker genes and reporter genes",
@@ -11456,10 +9399,10 @@
    ],
    "developer": ""
   },
-  "MON890343DAS015071SYNIR1624DAS402789": {
-   "id": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × DAS-4Ø278-9",
+  "MIR162MON89034GA21": {
+   "id": "MIR162 × MON89Ø34 × GA21",
    "organism": "",
-   "name": "MON-89Ø34-3 × DAS-Ø15Ø7-1 × SYN-IR162-4 × DAS-4Ø278-9 - Herbicide-tolerant, insect-resistant maize",
+   "name": "MIR162 × MON89034 × GA21 - Herbicide-tolerant, insect-resistant maize",
    "traits": [
     "Other",
     "Resistance to diseases and pests",
@@ -11468,8 +9411,124 @@
     "European corn borer (Ostrinia nubilalis)",
     "Fall armyworm (Spodoptera frugiperda)",
     "Resistance to herbicides",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MON874277MON890343SYNIR1624": {
+   "id": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4",
+   "organism": "",
+   "name": "MON-87427-7 × MON-89Ø34-3 × SYN-IR162-4 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYNIR6045DAS015071MON000219": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, insect resistant maize",
+   "traits": [
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Lepidoptera (butterflies and moths)",
     "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNIR1027MON159857": {
+   "id": "SYN-IR1Ø2-7 × MON-15985-7",
+   "organism": "",
+   "name": "SYN-IR1Ø2-7 × MON-15985-7 - Bollgard® III",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Kanamycin",
     "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNBT0111SYNIR1624SYNIR6045SYN053071MON000219": {
+   "id": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9",
+   "organism": "",
+   "name": "SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × SYN-Ø53Ø7-1 × MON-ØØØ21-9 - Herbicide tolerant, Insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624SYNIR6045MON890343": {
+   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 - Insect-resistant maize",
+   "traits": [
+    "Other",
+    "Resistance to diseases and pests",
+    "Coleoptera (beetles)",
+    "Colorado potato beetle (Leptinotarsa decemlineata)",
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624SYNIR6045MON890343SYN053071": {
+   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × MON-89Ø34-3 × SYN-Ø53Ø7-1 - Insect-resistant maize",
+   "traits": [
+    "Other",
+    "Resistance to diseases and pests",
+    "Coleoptera (beetles)",
+    "Colorado potato beetle (Leptinotarsa decemlineata)",
+    "Western corn rootworm (Diabrotica virgifera)",
+    "Northern corn rootworm (Diabrotica barberi)",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "MON874277MON874604SYNIR1624": {
+   "id": "MON-87427-7 × MON-8746Ø-4 × SYN-IR162-4",
+   "organism": "",
+   "name": "MON-87427-7 × MON-8746Ø-4 × SYN-IR162-4 - Herbicide-tolerant, insect-resistant, drought-tolerant maize",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Kanamycin",
+    "Cold / Heat",
+    "Drought",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "SYNIR1624SYNIR6045DAS015071": {
+   "id": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1",
+   "organism": "",
+   "name": "SYN-IR162-4 × SYN-IR6Ø4-5 × DAS-Ø15Ø7-1 - Glufosinate tolerant, insect resistant maize",
+   "traits": [
+    "Coleoptera (beetles)",
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Selectable marker genes and reporter genes",
+    "Other"
    ],
    "developer": ""
   },
@@ -11635,6 +9694,100 @@
     "Antioxidants",
     "Pigmentation / Coloration",
     "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "BCSGM1516XDAS444066": {
+   "id": "BCS-GM151-6 X DAS-444Ø6-6",
+   "organism": "",
+   "name": "BCS-GM151-6 x DAS-444Ø6-6 - Nematode-resistant and herbicide-tolerant soybean",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Nematodes",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "DP3054231DAS444066": {
+   "id": "DP-3Ø5423-1 × DAS-444Ø6-6",
+   "organism": "",
+   "name": "DP-3Ø5423-1 × DAS-444Ø6-6 - Herbicide-tolerant soybean with increased monounsaturated fatty acid",
+   "traits": [
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate",
+    "Sulfonylurea",
+    "Changes in quality and/or metabolite content",
+    "Lipid and fatty acids"
+   ],
+   "developer": ""
+  },
+  "DAS444066XMSTFG0722": {
+   "id": "DAS-444Ø6-6 X MST-FGØ72-2",
+   "organism": "",
+   "name": "DAS-444Ø6-6 x MST-FGØ72-2 - Balance GT, Enlist E3™ herbicide tolerant soybean",
+   "traits": [
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "DAS444066": {
+   "id": "DAS-444Ø6-6",
+   "organism": "",
+   "name": "DAS-444Ø6-6 - Enlist E3™ Soybean",
+   "traits": [
+    "Other",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "DAS814192DAS444066": {
+   "id": "DAS-81419-2 × DAS-444Ø6-6",
+   "organism": "",
+   "name": "DAS-81419-2 × DAS-444Ø6-6 - Conkesta Enlist E3™ Soybean",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "MSTFG0722": {
+   "id": "MST-FGØ72-2",
+   "organism": "",
+   "name": "MST-FGØ72-2 - Balance™ GT Soybean",
+   "traits": [
+    "Other",
+    "Resistance to herbicides",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "MSTFG0722ACSGM0064": {
+   "id": "MST-FGØ72-2 × ACS-GMØØ6-4",
+   "organism": "",
+   "name": "MST-FGØ72-2 × ACS-GMØØ6-4 - Soybean modified for herbicide tolerance",
+   "traits": [
+    "Glufosinate",
+    "Glyphosate",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "DAS684164": {
+   "id": "DAS-68416-4",
+   "organism": "",
+   "name": "DAS-68416-4 - Enlist™ Soybeans",
+   "traits": [
+    "Glufosinate",
+    "Other"
    ],
    "developer": ""
   }
