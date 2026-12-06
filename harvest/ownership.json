@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-06",
  "note": "Ownership as the registers state it, plus chains visible in the names themselves. Company filings are not read here, so this shows trading relationships rather than share ownership.",
  "groups": [
   {
@@ -563,7 +563,7 @@
    ]
   },
   {
-   "owner": "Care Fertility",
+   "owner": "CARE Fertility",
    "basis": "inferred from the site's own name",
    "sites": 15,
    "countries": [
@@ -2865,7 +2865,7 @@
    ]
   },
   {
-   "owner": "INGENES",
+   "owner": "Ingenes",
    "basis": "inferred from the site's own name",
    "sites": 3,
    "countries": [
@@ -2896,7 +2896,7 @@
    ]
   },
   {
-   "owner": "CITMER",
+   "owner": "Citmer",
    "basis": "inferred from the site's own name",
    "sites": 3,
    "countries": [
@@ -5341,7 +5341,7 @@
    ]
   },
   {
-   "owner": "FERTILAB",
+   "owner": "Fertilab",
    "basis": "inferred from the site's own name",
    "sites": 2,
    "countries": [
@@ -7683,7 +7683,7 @@
    ]
   },
   {
-   "owner": "Frontage Laboratories, Inc",
+   "owner": "Frontage Research, Inc",
    "basis": "stated by the register",
    "sites": 1,
    "countries": [
@@ -12230,7 +12230,7 @@
    ],
    "members": [
     {
-     "name": "One Boars Head Pointe CHARLOTTESVILLE, VA, UNITED STATES Tel: 434-924-3606 Fax: 434-924-3667",
+     "name": "136 Hospital Drive CHARLOTTESVILLE, VA, UNITED STATES Tel: 434-924-3606",
      "lat": 31.7769,
      "lng": 35.80204,
      "where": "www.virginia.edu",

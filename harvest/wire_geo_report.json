@@ -1,11 +1,11 @@
 {
  "after_merge": 0,
- "corpus": 839,
+ "corpus": 838,
  "mapped": 0,
  "reasons": {
-  "no_place_match": 1010,
+  "no_place_match": 1094,
   "sector_or_market": 8,
-  "supralocal": 27
+  "supralocal": 24
  },
- "wire_items": 1045
+ "wire_items": 1126
 }
