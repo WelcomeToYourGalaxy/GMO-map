@@ -1,6 +1,6 @@
 {
  "note": "US environmental-release authorisations harvested from the APHIS BRS public data files (public domain), plus hand-curated records from other registers. Only records with a release component are included — import and interstate movement are not releases. Every position is a state centroid: APHIS publishes release states, never coordinates, so every record is precise:false and draws as a dashed ring. Canadian records come from the CFIA PNT dataset and sit at the national centroid, because that register records a national approval rather than a planting location. Everywhere else is not yet harvested.",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "dropped": {
   "reason": "never authorised — withdrawn, denied, void, returned, incomplete or cancelled",
   "by_status": {
@@ -12,7 +12,7 @@
   "seen": 60577,
   "share_pct": 10.1
  },
- "source": "APHIS BRS public data files, 2026-12-06",
+ "source": "APHIS BRS public data files, 2026-12-07",
  "projects": [
   {
    "name": "DIR 201 — GM wheat & barley field trial (yield enhancement)",
@@ -523786,32 +523786,6 @@
    "checked": ""
   },
   {
-   "name": "10845 Wellness Way CONCORD, OH, UNITED STATES Tel: 1-440-357-3850 Fax: 1-440-357-3800",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": -32.8342,
-   "lng": -60.71138,
-   "state": "www.frontagelab.com",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Frontage Laboratories, Inc.",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Frontage Laboratories, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
    "name": "Frontage Laboratories, Inc.",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
@@ -523861,6 +523835,32 @@
    ],
    "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
    "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "10845 Wellness Way CONCORD, OH, UNITED STATES Tel: 1-440-357-3850 Fax: 1-440-357-3800",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": -32.8342,
+   "lng": -60.71138,
+   "state": "www.frontagelab.com",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Frontage Research, Inc.",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Frontage Research, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
    "checked": ""
   },
   {
@@ -541752,7 +541752,7 @@
    "checked": ""
   },
   {
-   "name": "One Boars Head Pointe CHARLOTTESVILLE, VA, UNITED STATES Tel: 434-924-3606 Fax: 434-924-3667",
+   "name": "136 Hospital Drive CHARLOTTESVILLE, VA, UNITED STATES Tel: 434-924-3606",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
    "lat": 31.7769,
