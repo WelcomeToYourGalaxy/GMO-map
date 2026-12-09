@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHTRGLMOSCBD2582162": {
@@ -12388,14 +12388,14 @@
    ],
    "developer": ""
   },
-  "SYNIR1027MON159857": {
-   "id": "SYN-IR1Ø2-7 × MON-15985-7",
+  "SYNIR1027SYNIR67B1": {
+   "id": "SYN-IR1Ø2-7 × SYN-IR67B-1",
    "organism": "",
-   "name": "SYN-IR1Ø2-7 × MON-15985-7 - Bollgard® III",
+   "name": "SYN-IR1Ø2-7 × SYN-IR67B-1 - VIPCOT™ cotton",
    "traits": [
     "Lepidoptera (butterflies and moths)",
-    "Kanamycin",
-    "Selectable marker genes and reporter genes"
+    "Cotton bollworm (Helicoverpa spp.)",
+    "Hygromycin"
    ],
    "developer": ""
   },
@@ -12411,42 +12411,6 @@
    ],
    "developer": ""
   },
-  "DAS210235DAS242365MON889138SYNIR1027": {
-   "id": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7 - Widestrike™ x Roundup Ready Flex™ x VIPCOT™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "SYNIR1027MON159857MON889138": {
-   "id": "SYN-IR1Ø2-7 × MON-15985-7 × MON-88913-8",
-   "organism": "",
-   "name": "SYN-IR1Ø2-7 × MON-15985-7 × MON-88913-8 - Insect resistant, Herbicide tolerant Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Hygromycin",
-    "Kanamycin",
-    "Streptomycin"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025BCSGH0058SYNIR1027": {
-   "id": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 - Insect resistant herbicide tolerant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
   "DAS210235DAS242365SYNIR1027": {
    "id": "DAS-21Ø23-5 × DAS-24236-5 × SYN-IR1Ø2-7",
    "organism": "",
@@ -12459,61 +12423,13 @@
    ],
    "developer": ""
   },
-  "BCSGH0025SYNIR1027SYNIR67B1": {
-   "id": "BCS-GHØØ2-5 × SYN-IR1Ø2-7 × SYN-IR67B-1",
+  "SYNIR1027MON159857": {
+   "id": "SYN-IR1Ø2-7 × MON-15985-7",
    "organism": "",
-   "name": "BCS-GHØØ2-5 × SYN-IR1Ø2-7 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
+   "name": "SYN-IR1Ø2-7 × MON-15985-7 - Bollgard® III",
    "traits": [
     "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "DAS242365DAS210235SYNIR1027DAS819107": {
-   "id": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × DAS-8191Ø-7",
-   "organism": "",
-   "name": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × DAS-8191Ø-7 - Herbicide tolerant, insect resistant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes",
-    "Other"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025BCSGH0058SYNIR1027SYNIR67B1": {
-   "id": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × SYN-IR67B-1",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025BCSGH0047BCSGH0058SYNIR1027": {
-   "id": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 - Glytol™ x Twinlink™ x VIPCOT™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025SYNIR1027": {
-   "id": "BCS-GHØØ2-5 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × SYN-IR1Ø2-7 - Insect resistant herbicide tolerant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glyphosate",
+    "Kanamycin",
     "Selectable marker genes and reporter genes"
    ],
    "developer": ""
@@ -12533,21 +12449,64 @@
    ],
    "developer": ""
   },
-  "BCSGH8114BCSGH0047BCSGH0058SYNIR1027MON887013": {
-   "id": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3",
+  "BCSGH0025BCSGH0058SYNIR1027SYNIR67B1": {
+   "id": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × SYN-IR67B-1",
    "organism": "",
-   "name": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3 - Herbicide-tolerant, insect-resistant cotton",
+   "name": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
    "traits": [
-    "Resistance to diseases and pests",
     "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "European corn borer (Ostrinia nubilalis)",
-    "Fall armyworm (Spodoptera frugiperda)",
-    "Resistance to herbicides",
     "Glufosinate",
     "Glyphosate",
-    "Resistance to antibiotics",
-    "Hygromycin"
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "DAS242365DAS210235SYNIR1027DAS819107": {
+   "id": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × DAS-8191Ø-7",
+   "organism": "",
+   "name": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × DAS-8191Ø-7 - Herbicide tolerant, insect resistant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Hygromycin",
+    "Selectable marker genes and reporter genes",
+    "Other"
+   ],
+   "developer": ""
+  },
+  "BCSGH0025BCSGH0058SYNIR1027": {
+   "id": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 - Insect resistant herbicide tolerant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "SYNIR1027MON159857MON889138": {
+   "id": "SYN-IR1Ø2-7 × MON-15985-7 × MON-88913-8",
+   "organism": "",
+   "name": "SYN-IR1Ø2-7 × MON-15985-7 × MON-88913-8 - Insect resistant, Herbicide tolerant Cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Hygromycin",
+    "Kanamycin",
+    "Streptomycin"
+   ],
+   "developer": ""
+  },
+  "BCSGH0025SYNIR1027": {
+   "id": "BCS-GHØØ2-5 × SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "BCS-GHØØ2-5 × SYN-IR1Ø2-7 - Insect resistant herbicide tolerant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
@@ -12564,26 +12523,15 @@
    ],
    "developer": ""
   },
-  "BCSGH0025BCSGH0058BCSGH0047SYNIR1027SYNIR67B1": {
-   "id": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × BCS-GHØØ4-7 × SYN-IR1Ø2-7 × SYN-IR67B-1",
+  "BCSGH0025BCSGH0047BCSGH0058SYNIR1027": {
+   "id": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7",
    "organism": "",
-   "name": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × BCS-GHØØ4-7 × SYN-IR1Ø2-7 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
+   "name": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 - Glytol™ x Twinlink™ x VIPCOT™ Cotton",
    "traits": [
     "Lepidoptera (butterflies and moths)",
     "Glufosinate",
     "Glyphosate",
     "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "SYNIR1027SYNIR67B1": {
-   "id": "SYN-IR1Ø2-7 × SYN-IR67B-1",
-   "organism": "",
-   "name": "SYN-IR1Ø2-7 × SYN-IR67B-1 - VIPCOT™ cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "Hygromycin"
    ],
    "developer": ""
   },
@@ -12606,6 +12554,58 @@
     "Neomycin",
     "Changes in quality and/or metabolite content",
     "Pigmentation / Coloration"
+   ],
+   "developer": ""
+  },
+  "BCSGH0025BCSGH0058BCSGH0047SYNIR1027SYNIR67B1": {
+   "id": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × BCS-GHØØ4-7 × SYN-IR1Ø2-7 × SYN-IR67B-1",
+   "organism": "",
+   "name": "BCS-GHØØ2-5 × BCS-GHØØ5-8 × BCS-GHØØ4-7 × SYN-IR1Ø2-7 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "DAS210235DAS242365MON889138SYNIR1027": {
+   "id": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7 - Widestrike™ x Roundup Ready Flex™ x VIPCOT™ Cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "BCSGH8114BCSGH0047BCSGH0058SYNIR1027MON887013": {
+   "id": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3",
+   "organism": "",
+   "name": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3 - Herbicide-tolerant, insect-resistant cotton",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
+    "European corn borer (Ostrinia nubilalis)",
+    "Fall armyworm (Spodoptera frugiperda)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate",
+    "Resistance to antibiotics",
+    "Hygromycin"
+   ],
+   "developer": ""
+  },
+  "BCSGH0025SYNIR1027SYNIR67B1": {
+   "id": "BCS-GHØØ2-5 × SYN-IR1Ø2-7 × SYN-IR67B-1",
+   "organism": "",
+   "name": "BCS-GHØØ2-5 × SYN-IR1Ø2-7 × SYN-IR67B-1 - Insect resistant herbicide tolerant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
