@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHTRGLMOSCBD2582162": {
@@ -12411,18 +12411,6 @@
    ],
    "developer": ""
   },
-  "DAS210235DAS242365SYNIR1027": {
-   "id": "DAS-21Ø23-5 × DAS-24236-5 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "DAS-21Ø23-5 × DAS-24236-5 × SYN-IR1Ø2-7 - Glufosinate-ammonium-tolerant, Insect-resistant cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Hygromycin",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
   "SYNIR1027MON159857": {
    "id": "SYN-IR1Ø2-7 × MON-15985-7",
    "organism": "",
@@ -12446,6 +12434,43 @@
     "Kanamycin",
     "Streptomycin",
     "Other"
+   ],
+   "developer": ""
+  },
+  "DAS210235DAS242365SYNIR1027": {
+   "id": "DAS-21Ø23-5 × DAS-24236-5 × SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "DAS-21Ø23-5 × DAS-24236-5 × SYN-IR1Ø2-7 - Glufosinate-ammonium-tolerant, Insect-resistant cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Hygromycin",
+    "Selectable marker genes and reporter genes"
+   ],
+   "developer": ""
+  },
+  "DAS242365DAS210235SYNIR1027MON889138DAS819107": {
+   "id": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × MON-88913-8 × DAS-8191Ø-7",
+   "organism": "",
+   "name": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × MON-88913-8 × DAS-8191Ø-7 - Insect resistant, herbicide tolerant cotton",
+   "traits": [
+    "Resistance to diseases and pests",
+    "Lepidoptera (butterflies and moths)",
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Glyphosate"
+   ],
+   "developer": ""
+  },
+  "BCSGH0025BCSGH0047BCSGH0058SYNIR1027": {
+   "id": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 - Glytol™ x Twinlink™ x VIPCOT™ Cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate",
+    "Selectable marker genes and reporter genes"
    ],
    "developer": ""
   },
@@ -12510,31 +12535,6 @@
    ],
    "developer": ""
   },
-  "DAS242365DAS210235SYNIR1027MON889138DAS819107": {
-   "id": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × MON-88913-8 × DAS-8191Ø-7",
-   "organism": "",
-   "name": "DAS-24236-5 × DAS-21Ø23-5 × SYN-IR1Ø2-7 × MON-88913-8 × DAS-8191Ø-7 - Insect resistant, herbicide tolerant cotton",
-   "traits": [
-    "Resistance to diseases and pests",
-    "Lepidoptera (butterflies and moths)",
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
-  "BCSGH0025BCSGH0047BCSGH0058SYNIR1027": {
-   "id": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "BCS-GHØØ2-5 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 - Glytol™ x Twinlink™ x VIPCOT™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate",
-    "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
   "MON887024MON159857SYNIR1027MON887013MON889138": {
    "id": "MON-887Ø2-4 × MON-15985-7 × SYN-IR1Ø2-7 × MON-887Ø1-3 × MON-88913-8",
    "organism": "",
@@ -12569,17 +12569,6 @@
    ],
    "developer": ""
   },
-  "DAS210235DAS242365MON889138SYNIR1027": {
-   "id": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7",
-   "organism": "",
-   "name": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7 - Widestrike™ x Roundup Ready Flex™ x VIPCOT™ Cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Glufosinate",
-    "Glyphosate"
-   ],
-   "developer": ""
-  },
   "BCSGH8114BCSGH0047BCSGH0058SYNIR1027MON887013": {
    "id": "BCS-GH811-4 × BCS-GHØØ4-7 × BCS-GHØØ5-8 × SYN-IR1Ø2-7 × MON-887Ø1-3",
    "organism": "",
@@ -12595,6 +12584,17 @@
     "Glyphosate",
     "Resistance to antibiotics",
     "Hygromycin"
+   ],
+   "developer": ""
+  },
+  "DAS210235DAS242365MON889138SYNIR1027": {
+   "id": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7",
+   "organism": "",
+   "name": "DAS-21Ø23-5 × DAS-24236-5 × MON-88913-8 × SYN-IR1Ø2-7 - Widestrike™ x Roundup Ready Flex™ x VIPCOT™ Cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Glufosinate",
+    "Glyphosate"
    ],
    "developer": ""
   },
@@ -12635,6 +12635,15 @@
     "Lepidoptera (butterflies and moths)",
     "Glufosinate",
     "Hygromycin"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD3028731": {
+   "id": "bch-lmo-scbd-302873-1",
+   "organism": "",
+   "name": "GloFish® Electric Green® Shark",
+   "traits": [
+    "Changes in physiology and/or production"
    ],
    "developer": ""
   }
