@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-13",
  "note": "AAALAC International accredited organisations. Voluntary accreditation, not a register: absence means not accredited, not no animal research. City-level positions only.",
  "projects": [
   {
@@ -4891,32 +4891,6 @@
    "checked": ""
   },
   {
-   "name": "Charles River Laboratories - Mattawan",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 42.20948,
-   "lng": -85.78445,
-   "state": "MATTAWAN, MI, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Charles River Laboratories International, Inc.",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Charles River Laboratories International, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
    "name": "Charles River Laboratories, Edinburgh",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
@@ -5183,6 +5157,32 @@
    "lat": 42.54648,
    "lng": -71.17367,
    "state": "WILMINGTON, MA, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Charles River Laboratories International, Inc.",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Charles River Laboratories International, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Charles River Laboratories - Mattawan",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 42.20948,
+   "lng": -85.78445,
+   "state": "MATTAWAN, MI, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -8999,7 +8999,7 @@
    "checked": ""
   },
   {
-   "name": "Envigo Global Services Inc.",
+   "name": "Envigo Global Services, Inc., an Inotiv Company",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
    "lat": 40.23315,
@@ -9008,7 +9008,7 @@
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
-   "company": "Envigo RMS LLC",
+   "company": "",
    "size": "",
    "status": "AAALAC accredited",
    "phase": "post",
@@ -9021,7 +9021,7 @@
     "lab_animals"
    ],
    "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Envigo RMS LLC. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
    "checked": ""
   },
   {
@@ -14537,7 +14537,7 @@
    "checked": ""
   },
   {
-   "name": "Reproductive Biology Center at the Louisiana State University Agricultural Center",
+   "name": "Pennington Biomedical Research Center",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
    "lat": 30.44942,
@@ -14563,7 +14563,7 @@
    "checked": ""
   },
   {
-   "name": "Pennington Biomedical Research Center",
+   "name": "Reproductive Biology Center at the Louisiana State University Agricultural Center",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
    "lat": 30.44942,
@@ -16874,32 +16874,6 @@
    ],
    "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
    "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of National Defense Medical University. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Rabbit Reproductive Medicine Research Laboratory",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 31.14336,
-   "lng": 121.66198,
-   "state": "SHANGHAI, P.R. CHINA",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "National Evaluation Centre for the Toxicology of Fertility Regulating Drug, Shanghai Institute of Planned Parenthood Research",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of National Evaluation Centre for the Toxicology of Fertility Regulating Drug, Shanghai Institute of Planned Parenthood Research. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
    "checked": ""
   },
   {
@@ -21713,12 +21687,12 @@
    "checked": ""
   },
   {
-   "name": "Safety Evaluation Center 8 Shenliao Donglu, Shenyang, Liaoning Province, 110021, P. R. China SHENYANG, LIAONING PROVINCE, P.R. CHINA Tel: 86-24-623534",
+   "name": "SYRICIT (Nantong) Co., Ltd.",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": -22.52044,
-   "lng": -63.79616,
-   "state": "Fax: 86-24-62353328",
+   "lat": 32.07184,
+   "lng": 120.97825,
+   "state": "NANTONG, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -21739,12 +21713,12 @@
    "checked": ""
   },
   {
-   "name": "SYRICIT (Nantong) Co., Ltd.",
+   "name": "Safety Evaluation Center 8 Shenliao Donglu, Shenyang, Liaoning Province, 110021, P. R. China SHENYANG, LIAONING PROVINCE, P.R. CHINA Tel: 86-24-623534",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 32.07184,
-   "lng": 120.97825,
-   "state": "NANTONG, P.R. CHINA",
+   "lat": -22.52044,
+   "lng": -63.79616,
+   "state": "Fax: 86-24-62353328",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -25665,12 +25639,12 @@
    "checked": ""
   },
   {
-   "name": "National Center for Toxicological Research",
+   "name": "White Oak Animal Program",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 34.27117,
-   "lng": -91.92483,
-   "state": "JEFFERSON, AR, UNITED STATES",
+   "lat": 38.99595,
+   "lng": -77.02762,
+   "state": "SILVER SPRING, MD, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -25691,12 +25665,12 @@
    "checked": ""
   },
   {
-   "name": "White Oak Animal Program",
+   "name": "National Center for Toxicological Research",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 38.99595,
-   "lng": -77.02762,
-   "state": "SILVER SPRING, MD, UNITED STATES",
+   "lat": 34.27117,
+   "lng": -91.92483,
+   "state": "JEFFERSON, AR, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -28444,32 +28418,6 @@
    ],
    "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
    "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Vertex Pharmaceuticals - Boston",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 42.35883,
-   "lng": -71.05783,
-   "state": "BOSTON, MA, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Vertex Pharmaceuticals, Inc.",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Vertex Pharmaceuticals, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
    "checked": ""
   },
   {

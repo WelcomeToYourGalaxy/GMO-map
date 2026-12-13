@@ -3,9 +3,9 @@
  "corpus": 838,
  "mapped": 0,
  "reasons": {
-  "no_place_match": 1094,
-  "sector_or_market": 8,
-  "supralocal": 24
+  "no_place_match": 1073,
+  "sector_or_market": 9,
+  "supralocal": 25
  },
- "wire_items": 1126
+ "wire_items": 1107
 }
