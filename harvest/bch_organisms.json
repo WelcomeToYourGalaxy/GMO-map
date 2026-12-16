@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-16",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHTRGLMOSCBD2582162": {
@@ -1066,18 +1066,6 @@
     "Resistance to antibiotics",
     "Kanamycin",
     "Selectable marker genes and reporter genes"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD2629971": {
-   "id": "bch-lmo-scbd-262997-1",
-   "organism": "",
-   "name": "Herbicide-tolerant Indian mustard (RF3 juncea canola)",
-   "traits": [
-    "Resistance to herbicides",
-    "Glufosinate",
-    "Changes in physiology and/or production",
-    "Reproduction"
    ],
    "developer": ""
   },
@@ -10397,16 +10385,6 @@
    ],
    "developer": ""
   },
-  "ACSBN0036": {
-   "id": "ACS-BNØØ3-6",
-   "organism": "",
-   "name": "ACS-BNØØ3-6 - InVigor™ canola",
-   "traits": [
-    "Glufosinate",
-    "Reproduction"
-   ],
-   "developer": ""
-  },
   "BCHLMOSCBD1010744": {
    "id": "bch-lmo-scbd-101074-4",
    "organism": "",
@@ -12623,6 +12601,28 @@
    "name": "GloFish® Electric Green® Zebrafish",
    "traits": [
     "Changes in quality and/or metabolite content"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD2629972": {
+   "id": "bch-lmo-scbd-262997-2",
+   "organism": "",
+   "name": "Herbicide-tolerant Indian mustard (RF3 juncea canola)",
+   "traits": [
+    "Resistance to herbicides",
+    "Glufosinate",
+    "Changes in physiology and/or production",
+    "Reproduction"
+   ],
+   "developer": ""
+  },
+  "ACSBN0036": {
+   "id": "ACS-BNØØ3-6",
+   "organism": "",
+   "name": "ACS-BNØØ3-6 - InVigor™ canola",
+   "traits": [
+    "Glufosinate",
+    "Reproduction"
    ],
    "developer": ""
   },

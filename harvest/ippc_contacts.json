@@ -1,6 +1,6 @@
 {
  "note": "IPPC official contact points, Article VIII.2. ORGANIZATION ONLY - the source is a contact list and every personal field is dropped before writing, with an assertion. No website is published in this source, so these name a body and do not link it.",
- "generated": "2026-12-13",
+ "generated": "2026-12-16",
  "contacts": [
   {
    "country": "Guyana",
@@ -239,7 +239,7 @@
   {
    "country": "Yemen",
    "region": "Near East",
-   "organization": "NPPO Yemen; Ministry of Agriculture & Irrigation, Aden; General Directorate of Plant Protection Department",
+   "organization": "NPPO Yemen; Ministry of Agriculture & Irrigation & Fisheries, Aden; General Directorate of Plant Protection Department",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
@@ -348,12 +348,6 @@
    "country": "Sweden",
    "region": "Europe",
    "organization": "Swedish Board of Agriculture",
-   "_source": "IPPC official contact points, Art. VIII.2"
-  },
-  {
-   "country": "Kenya",
-   "region": "Africa",
-   "organization": "KENYA PLANT HEALTH INSPECTORATE SERVICE (KEPHIS)",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
@@ -1098,6 +1092,12 @@
    "country": "Pakistan",
    "region": "Asia",
    "organization": "National Agri-trade & Food Safety Authority (NAFSA), Government of Pakistan",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Kenya",
+   "region": "Africa",
+   "organization": "Kenya Plant Health Inspectorate Service (KEPHIS)",
    "_source": "IPPC official contact points, Art. VIII.2"
   }
  ]
