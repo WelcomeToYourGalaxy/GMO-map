@@ -24,7 +24,7 @@
    "ok": false,
    "rows": 0,
    "url": "https://eping.wto.org/en/Search",
-   "message": "could not be fetched on the last run"
+   "message": "the workbook was fetched but could not be read: File is not a zip file"
   },
   {
    "name": "EFSA",
