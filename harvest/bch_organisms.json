@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHTRGLMOSCBD2582162": {
@@ -12598,6 +12598,25 @@
    ],
    "developer": ""
   },
+  "BCHLMOSCBD3028731": {
+   "id": "bch-lmo-scbd-302873-1",
+   "organism": "",
+   "name": "GloFish® Electric Green® Shark",
+   "traits": [
+    "Changes in physiology and/or production"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD454065": {
+   "id": "bch-lmo-scbd-45406-5",
+   "organism": "",
+   "name": "GloFish® Red zebrafish",
+   "traits": [
+    "Changes in quality and/or metabolite content",
+    "Pigmentation / Coloration"
+   ],
+   "developer": ""
+  },
   "BCHLMOSCBD2629972": {
    "id": "bch-lmo-scbd-262997-2",
    "organism": "",
@@ -12627,25 +12646,6 @@
    "traits": [
     "Changes in quality and/or metabolite content",
     "Pigmentation / Coloration"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD454065": {
-   "id": "bch-lmo-scbd-45406-5",
-   "organism": "",
-   "name": "GloFish® Red zebrafish",
-   "traits": [
-    "Changes in quality and/or metabolite content",
-    "Pigmentation / Coloration"
-   ],
-   "developer": ""
-  },
-  "BCHLMOSCBD3028731": {
-   "id": "bch-lmo-scbd-302873-1",
-   "organism": "",
-   "name": "GloFish® Electric Green® Shark",
-   "traits": [
-    "Changes in physiology and/or production"
    ],
    "developer": ""
   },
