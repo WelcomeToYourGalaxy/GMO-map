@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-20",
  "note": "HFEA licensed fertility clinics, from the A-Z listing. Positions from the published postcode.",
  "projects": [
   {
@@ -112,7 +112,7 @@
    "type": "Fertility clinic",
    "lat": 50.83481,
    "lng": -0.15078,
-   "state": "138, Dyke Road, Brighton, BN1 5PA",
+   "state": "138, Dyke Road, Brighton, East Sussex, BN1 5PA",
    "precise": true,
    "addr_grade": "operational",
    "impact": 2,
@@ -650,32 +650,6 @@
    ],
    "url": "www.bournhall.co.uk",
    "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
-   "checked": ""
-  },
-  {
-   "name": "Bourn Hall Stamford Fertility Health Suite, At The Broad Street Practice",
-   "source": "industry:repro",
-   "type": "Fertility clinic",
-   "lat": 52.65361,
-   "lng": -0.47834,
-   "state": "20-21, Broad Street, Stamford, PE9 1PG",
-   "precise": true,
-   "addr_grade": "operational",
-   "impact": 2,
-   "company": "Satellite clinic to Bourn Hall Clinic",
-   "size": "",
-   "status": "HFEA licensed — satellite",
-   "phase": "post",
-   "date": "",
-   "otype": "company",
-   "tags": [
-    "repro:clinics"
-   ],
-   "species": [
-    "human"
-   ],
-   "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
-   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to Bourn Hall Clinic. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
    "checked": ""
   },
   {
@@ -2478,7 +2452,7 @@
    "type": "Fertility clinic",
    "lat": 52.93714,
    "lng": -1.18519,
-   "state": "Nottingham Science Park, Unit 10 -12 Faraday Building, University Boulevard Nottingham, Nottinghamshire, NG7 2QP",
+   "state": "Nottingham Science Park, Unit 10 -12 Faraday Building, University Boulevard, Nottingham, Nottinghamshire, NG7 2QP",
    "precise": true,
    "addr_grade": "operational",
    "impact": 2,
@@ -3594,9 +3568,9 @@
    "name": "London Women's Clinic - Brighton",
    "source": "industry:repro",
    "type": "Fertility clinic",
-   "lat": 50.82002,
-   "lng": -0.13448,
-   "state": "Olivier House, 18 Marine Parade, Brighton, BN2 1TL",
+   "lat": 50.83837,
+   "lng": -0.14827,
+   "state": "169, Preston Rd, Brighton and Hove, Brighton, BN1 6AG",
    "precise": true,
    "addr_grade": "operational",
    "impact": 2,
@@ -3747,38 +3721,12 @@
    "checked": ""
   },
   {
-   "name": "London Womens Clinic Eastbourne",
-   "source": "industry:repro",
-   "type": "Fertility clinic",
-   "lat": 50.79132,
-   "lng": 0.29862,
-   "state": "6 Park View, Alder Close, Eastbourne, East Sussex, BN23 6QE",
-   "precise": true,
-   "addr_grade": "operational",
-   "impact": 2,
-   "company": "Satellite clinic to London Women's Clinic Bromley",
-   "size": "",
-   "status": "HFEA licensed — satellite",
-   "phase": "post",
-   "date": "",
-   "otype": "company",
-   "tags": [
-    "repro:clinics"
-   ],
-   "species": [
-    "human"
-   ],
-   "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
-   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic Bromley. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
-   "checked": ""
-  },
-  {
    "name": "London Women's Clinic Harrow",
    "source": "industry:repro",
    "type": "Fertility clinic",
-   "lat": 51.56497,
-   "lng": -0.33269,
-   "state": "The Clementine Churchill, Harrow, Sudbury Hill, HA1 3RX",
+   "lat": 51.58023,
+   "lng": -0.336,
+   "state": "Hygeia House, 66-68 College Road, Harrow, HA1 1BE",
    "precise": true,
    "addr_grade": "operational",
    "impact": 2,
@@ -3825,6 +3773,32 @@
    "checked": ""
   },
   {
+   "name": "London Women's Clinic, Brentwood",
+   "source": "industry:repro",
+   "type": "Fertility clinic",
+   "lat": 51.61836,
+   "lng": 0.30784,
+   "state": "Brentwood Town Hall, Ingrave Road, Brentwood, CM15 8AY",
+   "precise": true,
+   "addr_grade": "operational",
+   "impact": 2,
+   "company": "Satellite clinic to London Women's Clinic Bromley",
+   "size": "",
+   "status": "HFEA licensed — satellite",
+   "phase": "post",
+   "date": "",
+   "otype": "company",
+   "tags": [
+    "repro:clinics"
+   ],
+   "species": [
+    "human"
+   ],
+   "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
+   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic Bromley. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
+   "checked": ""
+  },
+  {
    "name": "London Women's Clinic, Bristol",
    "source": "industry:repro",
    "type": "Fertility clinic",
@@ -3854,11 +3828,11 @@
    "name": "London Women's Clinic, Cambridge",
    "source": "industry:repro",
    "type": "Fertility clinic",
-   "lat": 52.19529,
-   "lng": 0.12828,
-   "state": "Woodlands Surgery, 48-49 Bateman Street, Cambridge, Cambridgeshire, CB2 1LR",
-   "precise": true,
-   "addr_grade": "operational",
+   "lat": 54.0,
+   "lng": -2.55,
+   "state": "52, Mawson Road, Cambridge, Cambridgeshire, CB1 2HY",
+   "precise": false,
+   "addr_grade": "centroid",
    "impact": 2,
    "company": "Satellite clinic to London Women's Clinic",
    "size": "",
@@ -3873,7 +3847,7 @@
     "human"
    ],
    "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
-   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
+   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated. The postcode did not resolve, so this point sits at the centre of the country rather than at the clinic.",
    "checked": ""
   },
   {
@@ -3900,6 +3874,32 @@
    ],
    "url": "www.londonwomensclinic.com/darlington",
    "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
+   "checked": ""
+  },
+  {
+   "name": "London Women's Clinic, Swansea",
+   "source": "industry:repro",
+   "type": "Fertility clinic",
+   "lat": 51.62045,
+   "lng": -3.93307,
+   "state": "Ethos Building, Kings Road, Swansea, SA1 8AS",
+   "precise": true,
+   "addr_grade": "operational",
+   "impact": 2,
+   "company": "Satellite clinic to London Women's Clinic, Wales",
+   "size": "",
+   "status": "HFEA licensed — satellite",
+   "phase": "post",
+   "date": "",
+   "otype": "company",
+   "tags": [
+    "repro:clinics"
+   ],
+   "species": [
+    "human"
+   ],
+   "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
+   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic, Wales. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
    "checked": ""
   },
   {
@@ -3952,58 +3952,6 @@
    ],
    "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
    "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to The Lister Fertility Clinic. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
-   "checked": ""
-  },
-  {
-   "name": "LWC Brentwood",
-   "source": "industry:repro",
-   "type": "Fertility clinic",
-   "lat": 51.61836,
-   "lng": 0.30784,
-   "state": "Brentwood Town Hall, Ingrave Road, Brentwood, CM15 8AY",
-   "precise": true,
-   "addr_grade": "operational",
-   "impact": 2,
-   "company": "Satellite clinic to London Women's Clinic Bromley",
-   "size": "",
-   "status": "HFEA licensed — satellite",
-   "phase": "post",
-   "date": "",
-   "otype": "company",
-   "tags": [
-    "repro:clinics"
-   ],
-   "species": [
-    "human"
-   ],
-   "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
-   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic Bromley. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
-   "checked": ""
-  },
-  {
-   "name": "LWC Swansea",
-   "source": "industry:repro",
-   "type": "Fertility clinic",
-   "lat": 51.62045,
-   "lng": -3.93307,
-   "state": "Ethos Building, LWC Swansea, Kings Road, Swansea, SA1 8AS",
-   "precise": true,
-   "addr_grade": "operational",
-   "impact": 2,
-   "company": "Satellite clinic to London Women's Clinic, Wales",
-   "size": "",
-   "status": "HFEA licensed — satellite",
-   "phase": "post",
-   "date": "",
-   "otype": "company",
-   "tags": [
-    "repro:clinics"
-   ],
-   "species": [
-    "human"
-   ],
-   "url": "https://www.hfea.gov.uk/choose-a-fertility-clinic/",
-   "desc": "A fertility clinic licensed and inspected by the Human Fertilisation and Embryology Authority. Satellite clinic to London Women's Clinic, Wales. A satellite is where patients are seen; the licence sits with the parent clinic, so the regulator's paperwork and the treatment are in different places. A fertility clinic is where human embryos are made, selected and stored, and where assisted reproduction happens, like IVF, ICSI, egg and sperm donation, freezing embryos and eggs for later. The HFEA licenses every clinic in the United Kingdom, inspects them, and publishes findings and success rates clinic by clinic. No other fertility regulator publishes at this level, which makes the UK the one country where this sector can be read rather than estimated.",
    "checked": ""
   },
   {
@@ -4816,9 +4764,9 @@
    "name": "Sunderland Fertility Centre",
    "source": "industry:repro",
    "type": "Fertility clinic",
-   "lat": 54.97121,
-   "lng": -1.42847,
-   "state": "South Tyneside And Sunderland NHS FT, C/O Financial Services, South Tyneside District Hospital, South Shield, Harton Lan",
+   "lat": 54.90221,
+   "lng": -1.41033,
+   "state": "Sunderland Royal Hospital, Kayll Road, Sunderland, Tyne & Wear, SR4 7TP, United Kingdom",
    "precise": true,
    "addr_grade": "operational",
    "impact": 2,
@@ -4870,7 +4818,7 @@
    "type": "Fertility clinic",
    "lat": 50.83192,
    "lng": -0.20763,
-   "state": "16-17, Boundary Road, East Sussex, Hove, BN3 4EF",
+   "state": "16-17, Boundary Road, Hove, East Sussex, BN3 4EF",
    "precise": true,
    "addr_grade": "operational",
    "impact": 2,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-20",
  "note": "AAALAC International accredited organisations. Voluntary accreditation, not a register: absence means not accredited, not no animal research. City-level positions only.",
  "projects": [
   {
@@ -2447,12 +2447,12 @@
    "checked": ""
   },
   {
-   "name": "Baishan Facility, Beijing Vital River Laboratories Animal Technology Co Ltd.",
+   "name": "Zhangjiang & Waigaoqiao Facility, Charles River Accelerator & Development Laboratories (Shanghai) Co., Ltd.",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 39.99714,
-   "lng": 116.34363,
-   "state": "BEIJING, P.R. CHINA",
+   "lat": 31.14336,
+   "lng": 121.66198,
+   "state": "SHANGHAI, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -2473,12 +2473,12 @@
    "checked": ""
   },
   {
-   "name": "Zhangjiang & Waigaoqiao Facility, Charles River Accelerator & Development Laboratories (Shanghai) Co., Ltd.",
+   "name": "Baishan Facility, Beijing Vital River Laboratories Animal Technology Co Ltd.",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 31.14336,
-   "lng": 121.66198,
-   "state": "SHANGHAI, P.R. CHINA",
+   "lat": 39.99714,
+   "lng": 116.34363,
+   "state": "BEIJING, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -3227,12 +3227,12 @@
    "checked": ""
   },
   {
-   "name": "Candler Poultry Center, Boehringer Ingelheim Animal Health",
+   "name": "Boehringer Ingelheim Animal Health",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 34.29788,
-   "lng": -83.82407,
-   "state": "GAINESVILLE, GA, UNITED STATES",
+   "lat": 35.58438,
+   "lng": -78.79987,
+   "state": "FUQUAY VARINA, NC, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -3253,12 +3253,12 @@
    "checked": ""
   },
   {
-   "name": "Boehringer Ingelheim Animal Health",
+   "name": "Candler Poultry Center, Boehringer Ingelheim Animal Health",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 35.58438,
-   "lng": -78.79987,
-   "state": "FUQUAY VARINA, NC, UNITED STATES",
+   "lat": 34.29788,
+   "lng": -83.82407,
+   "state": "GAINESVILLE, GA, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -4709,6 +4709,32 @@
    "checked": ""
   },
   {
+   "name": "Charles River Laboratories, Research Models and Services - Germany GmbH",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 49.10609,
+   "lng": 8.85968,
+   "state": "SULZFELD, GERMANY",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Charles River Laboratories International, Inc.",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Charles River Laboratories International, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
    "name": "Charles River Laboratories - St. Constant",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
@@ -4741,32 +4767,6 @@
    "lat": 45.72487,
    "lng": 9.41591,
    "state": "CALCO (LC), ITALY",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Charles River Laboratories International, Inc.",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Charles River Laboratories International, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Charles River Laboratories, Research Models and Services - Germany GmbH",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 49.10609,
-   "lng": 8.85968,
-   "state": "SULZFELD, GERMANY",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -4897,6 +4897,32 @@
    "lat": 55.9445,
    "lng": -2.95349,
    "state": "TRANENT, EAST LOTHIAN, UNITED KINGDOM",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Charles River Laboratories International, Inc.",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Charles River Laboratories International, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Charles River Laboratories - Mattawan",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 42.20948,
+   "lng": -85.78445,
+   "state": "MATTAWAN, MI, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -5157,32 +5183,6 @@
    "lat": 42.54648,
    "lng": -71.17367,
    "state": "WILMINGTON, MA, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Charles River Laboratories International, Inc.",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Charles River Laboratories International, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Charles River Laboratories - Mattawan",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 42.20948,
-   "lng": -85.78445,
-   "state": "MATTAWAN, MI, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -5983,7 +5983,7 @@
    "checked": ""
   },
   {
-   "name": "Fujinomiya Technical Service Center and Surgical Section FUJINOMIYA-SHI, SHIZUOKA, JAPAN",
+   "name": "Fujinomiya Technical Service Center KITAYAMA, FUJINOMIYA-SHI, SHIZUOKA, JAPAN",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
    "lat": -6.56986,
@@ -6945,142 +6945,12 @@
    "checked": ""
   },
   {
-   "name": "Palo Alto Health Care System",
+   "name": "VA Loma Linda Healthcare System",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 37.44433,
-   "lng": -122.15985,
-   "state": "PALO ALTO, CA, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Department of Veterans Affairs",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Corporal Michael J. Crescenz Veteran's Affairs Medical Center",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 39.95272,
-   "lng": -75.16353,
-   "state": "PHILADELPHIA, PA, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Department of Veterans Affairs",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Kansas City Veterans Affairs Medical Center",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 39.1001,
-   "lng": -94.57814,
-   "state": "KANSAS CITY, MO, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Department of Veterans Affairs",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Central Arkansas Veterans Healthcare System",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 34.74651,
-   "lng": -92.28963,
-   "state": "LITTLE ROCK, AR, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Department of Veterans Affairs",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Tennessee Valley Healthcare System",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 36.16228,
-   "lng": -86.7743,
-   "state": "NASHVILLE, TN, UNITED STATES",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "Department of Veterans Affairs",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Oklahoma City Veterans Affairs Health Care System",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 35.47299,
-   "lng": -97.51705,
-   "state": "OKLAHOMA CITY, OK, UNITED STATES",
+   "lat": 34.0538,
+   "lng": -117.26109,
+   "state": "LOMA LINDA, CA, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -7803,12 +7673,12 @@
    "checked": ""
   },
   {
-   "name": "Samuel S. Stratton Veterans Affairs Medical Center",
+   "name": "James J. Peters Veterans Affairs Medical Center",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 42.65117,
-   "lng": -73.75497,
-   "state": "ALBANY, NY, UNITED STATES",
+   "lat": 40.84665,
+   "lng": -73.87859,
+   "state": "BRONX, NY, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -7829,12 +7699,12 @@
    "checked": ""
   },
   {
-   "name": "James J. Peters Veterans Affairs Medical Center",
+   "name": "Samuel S. Stratton Veterans Affairs Medical Center",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 40.84665,
-   "lng": -73.87859,
-   "state": "BRONX, NY, UNITED STATES",
+   "lat": 42.65117,
+   "lng": -73.75497,
+   "state": "ALBANY, NY, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -7985,12 +7855,142 @@
    "checked": ""
   },
   {
-   "name": "VA Loma Linda Healthcare System",
+   "name": "Palo Alto Health Care System",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 34.0538,
-   "lng": -117.26109,
-   "state": "LOMA LINDA, CA, UNITED STATES",
+   "lat": 37.44433,
+   "lng": -122.15985,
+   "state": "PALO ALTO, CA, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Department of Veterans Affairs",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Corporal Michael J. Crescenz Veteran's Affairs Medical Center",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 39.95272,
+   "lng": -75.16353,
+   "state": "PHILADELPHIA, PA, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Department of Veterans Affairs",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Kansas City Veterans Affairs Medical Center",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 39.1001,
+   "lng": -94.57814,
+   "state": "KANSAS CITY, MO, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Department of Veterans Affairs",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Central Arkansas Veterans Healthcare System",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 34.74651,
+   "lng": -92.28963,
+   "state": "LITTLE ROCK, AR, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Department of Veterans Affairs",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Tennessee Valley Healthcare System",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 36.16228,
+   "lng": -86.7743,
+   "state": "NASHVILLE, TN, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Department of Veterans Affairs",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Department of Veterans Affairs. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Oklahoma City Veterans Affairs Health Care System",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 35.47299,
+   "lng": -97.51705,
+   "state": "OKLAHOMA CITY, OK, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -16201,12 +16201,12 @@
    "checked": ""
   },
   {
-   "name": "Mispro Biotech Services Corporation - Cambridge",
+   "name": "Mispro Biotech Services Corporation - California",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 42.36563,
-   "lng": -71.104,
-   "state": "CAMBRIDGE, MA, UNITED STATES",
+   "lat": 37.79142,
+   "lng": -122.42019,
+   "state": "SOUTH SAN FRANCISCO AND PALO ALTO, CA, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -16227,12 +16227,12 @@
    "checked": ""
   },
   {
-   "name": "Mispro Biotech Services Corporation - California",
+   "name": "Mispro Biotech Services Corporation - Cambridge",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 37.79142,
-   "lng": -122.42019,
-   "state": "SOUTH SAN FRANCISCO AND PALO ALTO, CA, UNITED STATES",
+   "lat": 42.36563,
+   "lng": -71.104,
+   "state": "CAMBRIDGE, MA, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -21687,12 +21687,12 @@
    "checked": ""
   },
   {
-   "name": "SYRICIT (Nantong) Co., Ltd.",
+   "name": "Safety Evaluation Center 8 Shenliao Donglu, Shenyang, Liaoning Province, 110021, P. R. China SHENYANG, LIAONING PROVINCE, P.R. CHINA Tel: 86-24-623534",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 32.07184,
-   "lng": 120.97825,
-   "state": "NANTONG, P.R. CHINA",
+   "lat": -22.52044,
+   "lng": -63.79616,
+   "state": "Fax: 86-24-62353328",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -21713,12 +21713,12 @@
    "checked": ""
   },
   {
-   "name": "Safety Evaluation Center 8 Shenliao Donglu, Shenyang, Liaoning Province, 110021, P. R. China SHENYANG, LIAONING PROVINCE, P.R. CHINA Tel: 86-24-623534",
+   "name": "SYRICIT (Nantong) Co., Ltd.",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": -22.52044,
-   "lng": -63.79616,
-   "state": "Fax: 86-24-62353328",
+   "lat": 32.07184,
+   "lng": 120.97825,
+   "state": "NANTONG, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -25639,12 +25639,12 @@
    "checked": ""
   },
   {
-   "name": "White Oak Animal Program",
+   "name": "National Center for Toxicological Research",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 38.99595,
-   "lng": -77.02762,
-   "state": "SILVER SPRING, MD, UNITED STATES",
+   "lat": 34.27117,
+   "lng": -91.92483,
+   "state": "JEFFERSON, AR, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -25665,12 +25665,12 @@
    "checked": ""
   },
   {
-   "name": "National Center for Toxicological Research",
+   "name": "White Oak Animal Program",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 34.27117,
-   "lng": -91.92483,
-   "state": "JEFFERSON, AR, UNITED STATES",
+   "lat": 38.99595,
+   "lng": -77.02762,
+   "state": "SILVER SPRING, MD, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -28421,6 +28421,32 @@
    "checked": ""
   },
   {
+   "name": "Vertex Pharmaceuticals - Boston",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 42.35883,
+   "lng": -71.05783,
+   "state": "BOSTON, MA, UNITED STATES",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "Vertex Pharmaceuticals, Inc.",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Part of Vertex Pharmaceuticals, Inc.. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
    "name": "BIOVIVO-Institut Claude Bourgelat",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
@@ -29305,12 +29331,12 @@
    "checked": ""
   },
   {
-   "name": "WuXi AppTec (Suzhou) Co., Ltd. - LTD Division",
+   "name": "WuXi AppTec (Nanjing) Co., Ltd.",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 31.27871,
-   "lng": 120.72376,
-   "state": "SUZHOU, P.R. CHINA",
+   "lat": 32.08872,
+   "lng": 118.79175,
+   "state": "NANJING, JIANGSU, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -29331,12 +29357,12 @@
    "checked": ""
   },
   {
-   "name": "WuXi AppTec (Nanjing) Co., Ltd.",
+   "name": "WuXi AppTec (Suzhou) Co., Ltd. - LTD Division",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 32.08872,
-   "lng": 118.79175,
-   "state": "NANJING, JIANGSU, P.R. CHINA",
+   "lat": 31.27871,
+   "lng": 120.72376,
+   "state": "SUZHOU, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
