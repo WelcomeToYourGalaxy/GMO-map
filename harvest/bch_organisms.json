@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHTRGLMOSCBD2582162": {
@@ -12336,17 +12336,6 @@
    ],
    "developer": ""
   },
-  "SYNIR1027SYNIR67B1": {
-   "id": "SYN-IR1Ø2-7 × SYN-IR67B-1",
-   "organism": "",
-   "name": "SYN-IR1Ø2-7 × SYN-IR67B-1 - VIPCOT™ cotton",
-   "traits": [
-    "Lepidoptera (butterflies and moths)",
-    "Cotton bollworm (Helicoverpa spp.)",
-    "Hygromycin"
-   ],
-   "developer": ""
-  },
   "SYNIR1027SYNIR67B1MON889138": {
    "id": "SYN-IR1Ø2-7 × SYN-IR67B-1 × MON-88913-8",
    "organism": "",
@@ -12355,6 +12344,17 @@
     "Lepidoptera (butterflies and moths)",
     "Cotton bollworm (Helicoverpa spp.)",
     "Glyphosate",
+    "Hygromycin"
+   ],
+   "developer": ""
+  },
+  "SYNIR1027SYNIR67B1": {
+   "id": "SYN-IR1Ø2-7 × SYN-IR67B-1",
+   "organism": "",
+   "name": "SYN-IR1Ø2-7 × SYN-IR67B-1 - VIPCOT™ cotton",
+   "traits": [
+    "Lepidoptera (butterflies and moths)",
+    "Cotton bollworm (Helicoverpa spp.)",
     "Hygromycin"
    ],
    "developer": ""

@@ -1,6 +1,6 @@
 {
  "note": "IPPC official contact points, Article VIII.2. ORGANIZATION ONLY - the source is a contact list and every personal field is dropped before writing, with an assertion. No website is published in this source, so these name a body and do not link it.",
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "contacts": [
   {
    "country": "Guyana",
@@ -435,12 +435,6 @@
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
-   "country": "Guinea",
-   "region": "Africa",
-   "organization": "Direction Nationale de la Protection des Végétaux et des Denrées Stockées (DNPV/DS)",
-   "_source": "IPPC official contact points, Art. VIII.2"
-  },
-  {
    "country": "Côte d'Ivoire",
    "region": "Africa",
    "organization": "Ministère d'Etat, Ministère de l'Agriculture et du Développement Rural",
@@ -606,12 +600,6 @@
    "country": "Indonesia",
    "region": "Asia",
    "organization": "Indonesian Quarantine Authority",
-   "_source": "IPPC official contact points, Art. VIII.2"
-  },
-  {
-   "country": "Viet Nam",
-   "region": "Asia",
-   "organization": "PLANT PROTECTION DEPARTMENT, MINISTRY OF AGRICULTURE AND RURAL DEVELOPMENT",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
@@ -1098,6 +1086,18 @@
    "country": "Kenya",
    "region": "Africa",
    "organization": "Kenya Plant Health Inspectorate Service (KEPHIS)",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Guinea",
+   "region": "Africa",
+   "organization": "Direction Nationale de la Protection des Vegetaux et des Denn!es Stockees (DNPV-DS) I Ministere de I' Agriculture",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Viet Nam",
+   "region": "Asia",
+   "organization": "Plant Production and Protection Department, Ministry of Agriculture and Environment",
    "_source": "IPPC official contact points, Art. VIII.2"
   }
  ]
