@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "note": "Keyed on the normalised identifier: upper case, Ø folded to O, punctuation removed.",
  "organisms": {
   "BCHTRGLMOSCBD2582162": {
@@ -10877,17 +10877,6 @@
    ],
    "developer": ""
   },
-  "BCHLMOSCBD3008541": {
-   "id": "bch-lmo-scbd-300854-1",
-   "organism": "",
-   "name": "NovoFly™",
-   "traits": [
-    "Other",
-    "Changes in quality and/or metabolite content",
-    "Pigmentation / Coloration"
-   ],
-   "developer": ""
-  },
   "MON953793": {
    "id": "MON-95379-3",
    "organism": "",
@@ -12665,6 +12654,17 @@
    "traits": [
     "Glufosinate",
     "Reproduction"
+   ],
+   "developer": ""
+  },
+  "BCHLMOSCBD3008541": {
+   "id": "bch-lmo-scbd-300854-1",
+   "organism": "",
+   "name": "NovoFly™",
+   "traits": [
+    "Other",
+    "Changes in quality and/or metabolite content",
+    "Pigmentation / Coloration"
    ],
    "developer": ""
   }
