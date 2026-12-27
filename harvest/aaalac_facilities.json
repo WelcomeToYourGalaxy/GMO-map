@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-27",
  "note": "AAALAC International accredited organisations. Voluntary accreditation, not a register: absence means not accredited, not no animal research. City-level positions only.",
  "projects": [
   {
@@ -17449,12 +17449,38 @@
    "checked": ""
   },
   {
-   "name": "National Institute of Allergy and Infectious Diseases - Morgan Island",
+   "name": "NewLab Biotechnology Co., Ltd",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 32.47741,
-   "lng": -80.51955,
-   "state": "MORGAN ISLAND, BEAUFORT, SC, UNITED STATES",
+   "lat": 30.42725,
+   "lng": 104.07316,
+   "state": "CHENGDU CITY, P.R. CHINA",
+   "precise": false,
+   "addr_grade": "administrative",
+   "impact": 2,
+   "company": "",
+   "size": "",
+   "status": "AAALAC accredited",
+   "phase": "post",
+   "date": "",
+   "otype": "institute",
+   "tags": [
+    "animals:services"
+   ],
+   "species": [
+    "lab_animals"
+   ],
+   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
+   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
+   "checked": ""
+  },
+  {
+   "name": "Rocky Mountain Laboratories",
+   "source": "industry:animals",
+   "type": "Accredited animal research organisation",
+   "lat": 46.2472,
+   "lng": -114.15555,
+   "state": "HAMILTON, MT, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -17475,12 +17501,12 @@
    "checked": ""
   },
   {
-   "name": "Rocky Mountain Laboratories",
+   "name": "National Institute of Allergy and Infectious Diseases - Morgan Island",
    "source": "industry:animals",
    "type": "Accredited animal research organisation",
-   "lat": 46.2472,
-   "lng": -114.15555,
-   "state": "HAMILTON, MT, UNITED STATES",
+   "lat": 32.47741,
+   "lng": -80.51955,
+   "state": "MORGAN ISLAND, BEAUFORT, SC, UNITED STATES",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
@@ -29623,32 +29649,6 @@
    "lat": 31.14336,
    "lng": 121.66198,
    "state": "SHANGHAI, P.R. CHINA",
-   "precise": false,
-   "addr_grade": "administrative",
-   "impact": 2,
-   "company": "",
-   "size": "",
-   "status": "AAALAC accredited",
-   "phase": "post",
-   "date": "",
-   "otype": "institute",
-   "tags": [
-    "animals:services"
-   ],
-   "species": [
-    "lab_animals"
-   ],
-   "url": "https://www.aaalac.org/accreditation/directory/directory-of-accredited-organizations-search-result/",
-   "desc": "An organisation accredited by AAALAC International for its care and use of laboratory animals. Accreditation is voluntary and paid for, so this is a list of organisations that chose to be inspected rather than a register of everyone doing the work. An organisation absent from it is not accredited; that says nothing about whether it uses animals. In several countries the largest users are absent for exactly that reason. The directory gives a city and country and no street address, so this point marks where the organisation is registered rather than the building where animals are held.",
-   "checked": ""
-  },
-  {
-   "name": "Zhanyuan Biological Technology (Chengdu) Co., LTD",
-   "source": "industry:animals",
-   "type": "Accredited animal research organisation",
-   "lat": 30.42725,
-   "lng": 104.07316,
-   "state": "CHENGDU CITY, P.R. CHINA",
    "precise": false,
    "addr_grade": "administrative",
    "impact": 2,
