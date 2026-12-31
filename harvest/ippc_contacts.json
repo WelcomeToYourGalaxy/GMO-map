@@ -1,6 +1,6 @@
 {
  "note": "IPPC official contact points, Article VIII.2. ORGANIZATION ONLY - the source is a contact list and every personal field is dropped before writing, with an assertion. No website is published in this source, so these name a body and do not link it.",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "contacts": [
   {
    "country": "Guyana",
@@ -384,12 +384,6 @@
    "country": "Costa Rica",
    "region": "Latin America and Caribbean",
    "organization": "Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería",
-   "_source": "IPPC official contact points, Art. VIII.2"
-  },
-  {
-   "country": "Lao People's Democratic Republic",
-   "region": "Asia",
-   "organization": "Department of Agriculture, Ministry of Agriculture and Forestry",
    "_source": "IPPC official contact points, Art. VIII.2"
   },
   {
@@ -1098,6 +1092,12 @@
    "country": "Viet Nam",
    "region": "Asia",
    "organization": "Plant Production and Protection Department, Ministry of Agriculture and Environment",
+   "_source": "IPPC official contact points, Art. VIII.2"
+  },
+  {
+   "country": "Lao People's Democratic Republic",
+   "region": "Asia",
+   "organization": "DEPARTMENT OF AGRICULTURE",
    "_source": "IPPC official contact points, Art. VIII.2"
   }
  ]
